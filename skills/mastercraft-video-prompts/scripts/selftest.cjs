@@ -106,13 +106,13 @@ const noCaps=clone(valid);delete noCaps.capabilities;const nc=validatePlan(noCap
 const overlap=clone(valid);overlap.clips[0].dialogue.push({speaker:"Ren",text:"What?",start_s:2,end_s:3});assert.ok(validatePlan(overlap).some(x=>x.code==="DIALOGUE_OVERLAP"));count++;
 overlap.clips[0].dialogue[1].overlap=true;assert.ok(!validatePlan(overlap).some(x=>x.code==="DIALOGUE_OVERLAP"));count++;
 // Prompt size: UTF-16 count includes whitespace and supplementary characters.
-for(const [name,size,expected] of [["below",21999,false],["at",22000,false],["above",22001,true]]){
+for(const [name,size,expected] of [["below",19999,false],["at",20000,false],["above",20001,true]]){
   const p=clone(valid);p.clips[0].prompt="a".repeat(size-1)+"\n";
   assert.equal(validatePlan(p).some(x=>x.code==="PROMPT_LENGTH"),expected,name);count++;
 }
 const stricter=clone(valid);stricter.capabilities.max_prompt_chars=100;stricter.clips[0].prompt="a".repeat(101);assert.ok(validatePlan(stricter).some(x=>x.code==="PROMPT_LENGTH"));count++;
-const looser=clone(valid);looser.capabilities.max_prompt_chars=30000;looser.clips[0].prompt="a".repeat(22001);assert.ok(validatePlan(looser).some(x=>x.code==="PROMPT_LENGTH"));count++;
-const unicode=clone(valid);unicode.clips[0].prompt="😀".repeat(11000)+"a";assert.ok(validatePlan(unicode).some(x=>x.code==="PROMPT_LENGTH"));count++;
+const looser=clone(valid);looser.capabilities.max_prompt_chars=30000;looser.clips[0].prompt="a".repeat(20001);assert.ok(validatePlan(looser).some(x=>x.code==="PROMPT_LENGTH"));count++;
+const unicode=clone(valid);unicode.clips[0].prompt="😀".repeat(10000)+"a";assert.ok(validatePlan(unicode).some(x=>x.code==="PROMPT_LENGTH"));count++;
 const invalidLimit=clone(valid);invalidLimit.capabilities.max_prompt_chars=0;assert.ok(validatePlan(invalidLimit).some(x=>x.code==="CAPABILITY_VALUE"));count++;
-const separate=clone(valid);separate.clips.forEach(c=>c.prompt="a".repeat(22000));assert.ok(!validatePlan(separate).some(x=>x.code==="PROMPT_LENGTH"));count++;
+const separate=clone(valid);separate.clips.forEach(c=>c.prompt="a".repeat(20000));assert.ok(!validatePlan(separate).some(x=>x.code==="PROMPT_LENGTH"));count++;
 console.log(count+" structural checks passed.");
