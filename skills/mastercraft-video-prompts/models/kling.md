@@ -39,3 +39,6 @@ For 4.0, Kling's own guide uses labelled sections in this order: style, characte
 - 4.0 image-to-video: the first frame is the main driver; an empty prompt is allowed.
 
 Sources: Kling API docs and 4.0 prompt guide (official); live Kling MCP model specification read 2026-12-15 (official); Replicate and Runway listings (host).
+
+## Higgsfield-specific preflight (2026-12-15)
+Higgsfield explicitly states that Kling 4.5 Preview accepts images only as optional start/end frames, with no independent References mode. Kling 4.0 offers separate image/video references, up to 30 s. Sources: https://higgsfield.ai/blog/kling-4-5-on-higgsfield and https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-kling. Do not label sheets as bound image_1 etc. in a 4.5 Frames-only prompt. Make a clean scene-specific first frame and optional compatible last frame using approved designs, or use 4.0 References in shorter joined clips. Endpoint conditioning does not guarantee mid-clip identity. The owner's host reports 22,000 characters; retain the existing 20,000-character working ceiling as headroom unless the owner changes it. Never infer reference binding from resemblance alone.
