@@ -2,7 +2,7 @@
 name: mastercraft-video-prompts
 description: Create, improve, adapt, or repair AI video and animation prompts, especially Kling text-to-video, image-to-video, character references, multi-shot scenes, choreography, dialogue/lip sync, cinematography, art direction, and continuity.
 metadata:
-  version: "0.5.1"
+  version: "0.5.2"
   evidence-status: "Workflow and structural validation tested; footage quality not yet benchmarked"
 ---
 # Mastercraft
@@ -36,6 +36,7 @@ Describe motion through visible timing, weight, contact, response, lag, dispersa
 For reference-driven scenes, let actual approved images carry stable visual facts; text specifies asset ownership, vulnerable identity distinctions, performance and authorized changes. Without usable references, give sufficient original design and set direction. For sequences, keep shared invariants once, local shot action/response and a compact persistent-state log. Choose sustained or rapid coverage according to dramatic intent, not a fixed shot count. Modulate acting, drawing cadence, camera, effects and sound together; preserve causal motion and sound across cuts. Never mistake JSON organization for native model control.
 
 ## 4. Preflight and deliver
+**Hard prompt ceiling: 22,000 characters per generation input, including whitespace, punctuation, dialogue, reference handles and any serialized prompt formatting.** Use the lower limit if the actual host/model or user requires one; separate character and token limits must both be respected. Count the exact final paste-ready text when a counting tool is available (conservatively use UTF-16 code units); if unavailable, leave generous headroom and do not claim an exact count. The ceiling is not a length target. Prefer the shortest sufficient prompt. Consolidate shared invariants, remove redundant reference descriptions and decorative language, then compact shot-local instructions. Preserve exact dialogue, essential identities, chronology, causal motion, camera, style, sound and continuity. Never truncate mid-instruction or drop a required beat to fit. If necessary, use independently complete prompts for genuinely separate generation jobs; do not bypass a single-job limit by splitting text across fields. Recount after revisions. Keep production notes outside the prompt.
 Check: intent retained; actions/ownership and cast clear; spatial and state continuity; time fits native mode; actual refs/settings possible; no contradictions; appropriate composition/weight/sound; exact dialogue preserved. Distinguish target timing from guaranteed timing. Fix critical defects before polishing. For complex sequences, optional [plan validator](scripts/check-plan.cjs) checks structural issues only; it cannot judge footage or semantics.
 
 Deliver actual copyable generation text, not a description of what the prompt should say. Keep settings, asset setup, edit instructions and assumptions outside the pasted prompt unless intended as model input. Provide one strong default; variants only for meaningful alternatives or on request. For prompt-only requests, return the prompt with essential caveats only. Don't generate or spend credits unless requested.

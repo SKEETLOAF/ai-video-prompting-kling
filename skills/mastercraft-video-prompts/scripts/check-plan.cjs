@@ -20,6 +20,7 @@ function validatePlan(plan) {
   if(cap.verified===true&&!verified)err("CAPABILITY_SOURCE","capabilities","Verified limits need a source and exact mode/host identifier.");
   if(!verified)warn("UNVERIFIED_CAPS","capabilities","Native limits not checked; confirm selected model/mode/host.");
   if(verified)for(const k of ["max_clip_s","min_clip_s","max_shots","max_refs"]){if(cap[k]!==undefined&&(!num(cap[k])||cap[k]<0||(k.endsWith("clip_s")&&cap[k]===0)))err("CAPABILITY_VALUE","capabilities."+k,"Invalid supplied limit.");}
+  if(verified&&cap.max_prompt_chars!==undefined&&(!Number.isInteger(cap.max_prompt_chars)||cap.max_prompt_chars<=0))err("CAPABILITY_VALUE","capabilities.max_prompt_chars","Expected a positive integer character limit.");
   const actors=new Set(),beats=new Set(),assets=new Map(),clipIds=new Set(),covered=new Set();
   for(const [i,a] of arr(plan.actors,"actors").entries()){
     if(!str(a)||actors.has(a))err("ACTOR_ID",`actors[${i}]`,"Use unique nonempty actor IDs.");else actors.add(a);
@@ -55,7 +56,11 @@ function validatePlan(plan) {
       if(num(cap.min_clip_s)&&native<cap.min_clip_s)err("NATIVE_MIN",p,"Generation is shorter than supplied verified minimum.");
     }
     if(!str(c.prompt))err("PROMPT",p,"Provide actual paste-ready prompt text.");
-    else if(/\{\{[^}]+\}\}|\[INSERT[^\]]*\]|<YOUR_[^>]+>|\[AS ABOVE\]/i.test(c.prompt))err("PLACEHOLDER",p,"Resolve template placeholders before use.");
+    else {
+      if (/\{\{[^}]+\}\}|\[INSERT[^\]]*\]|<YOUR_[^>]+>|\[AS ABOVE\]/i.test(c.prompt))err("PLACEHOLDER",p,"Resolve template placeholders before use.");
+      const limit=verified&&Number.isInteger(cap.max_prompt_chars)&&cap.max_prompt_chars>0?Math.min(22000,cap.max_prompt_chars):22000;
+      if(c.prompt.length>limit)err("PROMPT_LENGTH",p+".prompt",`Prompt has ${c.prompt.length} UTF-16 code units; maximum is ${limit}. Compact without dropping required beats or use independent generation jobs.`);
+    }
     const used=new Set();
     for(const ref of arr(c.assets,p+".assets")){
       if(used.has(ref))warn("DUP_REF",p,`Repeated asset ${String(ref)}.`);
