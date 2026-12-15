@@ -33,3 +33,6 @@ The 45-second sequence has 25 shots (mean 1.8 s; range 0.5–4 s). It alternates
 
 ## Acceptance checks
 Every asset has a real supported binding; no invented appearance from missing references. Every required event appears once unless intentional repetition is specified. Every local cast count and persistent-state exception is consistent. Timing intervals cover the edit without gaps, overlap or accidental restarts. Editorial changes serve the dramatic event. Speech is timed naturally and correct in language and attribution. Review actual footage before claiming the approach is validated.
+
+## Follow-up footage evidence (2026-12-15)
+The owner subsequently supplied the actual Last Train MP4. See [inspected footage review](last-train-footage-review.md) for measured metadata, observed state/shot timing, successes, and repair hypotheses. This is direct visual evidence from one generation, not a controlled reference or JSON-format benchmark. Owner also reports a 22,000-character input limit in their host; confirm limits for the specific mode when necessary.
