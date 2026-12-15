@@ -21,6 +21,15 @@ E. Keyframes: approved start/target state, visible intervening actions and timin
 F. Dialogue: exact speaker and addressee, line, language, pace, visible mouth behavior and listener reactions; align actual audio in post when needed.
 G. Repair/edit: source, localized change, interval or affected area, preservation conditions. Do not regenerate unaffected footage by default.
 
+## Reference-conditioned compilation and modulation
+When actual character and location images are supported, assign each its exclusive identity/set responsibility. Inspect the assets, identify vulnerable distinctions (e.g. collar, accessory ownership, color blocks), and describe only essential visual locks and new performance; do not force a redundant prose reconstruction. For text-only requests retain detailed visual construction. Reference fidelity applies to baseline and unchanged features, not explicitly authorized motion or damage. Separate source facts, mutable state, and unresolved offscreen geometry. Use alternate approved views when necessary.
+
+Choose a scene-specific rhythm profile: sustained observation, rapid action coverage, or deliberate alternation. For each timed passage identify the dominant visible event, camera relation, motion and reaction, sound, and exit state. Optional local visible-cast counts prevent unintended actors in inserts or environment-only shots. Maintain a short range-based state log for location/facing, motion phase, ownership, costume/injury changes, set changes and sound tails. A cut inherits this state unless a visible event changes it. Distinguish a new event from alternate coverage of the same event. Do not let decorative transitions replace continuous cause and response.
+
+For stylized extreme speed, choose what is drawn sharply, what is directionally smeared, what poses are omitted intentionally and what environmental feedback arrives later; for ordinary motion, preserve readable intermediate poses, support and secondary lag. Distinguish presentation fps from character/camera drawing cadence. Frame-exact holds and shot boundaries remain targets unless a supported control or post achieves them. Match pacing and Japanese or other language-specific speech to an actual read when available.
+
+For long prompts, preserve the user's requested detail while consolidating redundant instructions. A full production JSON may retain reusable metadata, but a model-facing JSON should not contain multiple copies of the same directions. Natural-language and JSON alternatives should be semantically equivalent for a fair comparison. Do not represent custom JSON fields as native control knobs. See [owner-reported prompt studies](reference-conditioned-animation-studies.md).
+
 ## Phase 4: Phrase for observable events
 | Abstract goal | Observable evidence |
 |---|---|
