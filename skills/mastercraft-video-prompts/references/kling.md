@@ -32,3 +32,6 @@ Multi-shot: Shared continuity first; then Shot 1 (3s) establishing; Shot 2 (4s) 
 
 ## Constraints
 Never paste planning metadata as if it sets FPS, duration or aspect ratio. Verify actual UI controls and final file properties. Use exact reference handles supplied by the interface, not invented @names. Do not rely on text to guarantee watermarks, anatomy, frame-exact cuts or speech alignment. Use post-production for hard synchronization, clean typography, music continuity and precise editorial timing.
+
+## v0.3 ensemble and voice notes
+Kling 3.0/Omni guides document multi-image Elements (2–4 images) and character voice association; 3.0 Omni documents voice recordings of at least 3s in its multi-image element workflow. Native audio and lip-sync support vary by mode and host. Use actual provider bindings, not merely typed names. Character, set, prop, style and motion refs have separate responsibilities; check available slots and compatible combinations before compiling. A voice reference does not automatically specify timed dialogue. See cast-continuity.md, dialogue-performance.md and environment-continuity.md. Advertised capabilities are not guaranteed adherence.

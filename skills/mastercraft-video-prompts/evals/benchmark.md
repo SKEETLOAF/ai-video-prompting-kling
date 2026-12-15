@@ -22,3 +22,23 @@ Use the same actual model, endpoint, duration, resolution, audio setting and sou
 ID drift -> verify assets and bindings; state bleed -> separate wardrobe/weapon anchors; wrong action -> specify causal beats and simplify; contact failure -> stage or keyframe; unwanted cut -> inspect multi-shot mode; camera drift -> specify one camera path; wrong timing -> rebase local timing and trim; speech mismatch -> separate speakers or dub; service failure -> log error and validate settings separately. A single result is a clue, not proof.
 
 Promote a rule only after repeatable evidence within defined model/mode conditions. Record exceptions and update the versioned reference. Keep failed hypotheses for future testing.
+
+## v0.3 mastery tests (unrun)
+| ID | Challenge | Comparison | Gates |
+|---|---|---|---|
+| T9 | Recurring character six angles, two locations | names vs bound refs | face, silhouette, voice |
+| T10 | Similar actors crossing and occluding | binding vs staging + binding | swaps, duplicates, costume |
+| T11 | Three-character station dialogue | script vs speaker/listener ledger | correct mouths, words, compass |
+| T12 | Four interacting actors | generic vs actor beat plan | roles, timing, geometry |
+| T13 | Dialogue sync | native vs audio-first where supported | measured offset, voice, face |
+| T14 | One action three camera paths | static vs track vs arc | attention, contact, geography |
+| T15 | Cast across anime, 3D, painterly, realism | text vs style-specific anchors | identity AND medium |
+| T16 | Recurring set reverse and detail views | text vs map/multi-view anchors | landmarks, light, orientation |
+| T17 | Living crowd in a conversation | generic vs layered crowd ledger | duplicates, distracting activity, reaction |
+| T18 | Quiet scene with negative space | busy vs intentional hierarchy | focal clarity, mood, appropriate detail |
+| T19 | Weighted motion and material contact | action only vs force/spacing/response | grounding, inertia, feedback |
+| T20 | Dispersal/settling | generic particles vs causal decay | source, travel, residual continuity |
+| T21 | Impact audiovisual timing | generated audio vs edited cues | sync, weight, mix intelligibility |
+| T22 | Restrained vs elaborate effects | same story and choreography | clarity, emotion, appeal, style fit |
+| T23 | Full ensemble scene, repeated across styles | grouped vs separate generation | all cast, set, timing and sound gates |
+Log actual references, host, version, settings, seeds where supported, actor-specific identity and voice, exact transcript, measured AV offset if observable, environment drift, crowd coherence, hierarchy, felt weight, decay, visual appeal, effects appropriateness and cost. Separate subjective reviewer ratings from measurable checks; blind comparisons where practical. Do not equate restrained with always better or flashy with always worse; judge against the brief. Treat scene continuity and wrong speaker as critical failures when story depends on them. Expand after exploratory repeated samples; no fabricated scores.

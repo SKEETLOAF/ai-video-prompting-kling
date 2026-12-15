@@ -2,7 +2,7 @@
 name: mastercraft-video-prompts
 description: Create, adapt, critique, and repair AI video generation prompts, especially for Kling text-to-video, image-to-video, Omni references, keyframes, multi-shot cinematic sequences, anime action, character performance, trailers, and video editing.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   evidence-status: "Documentation-grounded; generation evaluation pending"
 ---
 # Mastercraft
@@ -21,8 +21,18 @@ Load only relevant files:
 - [Evaluation](evals/benchmark.md): tests, scoring, debugging and evidence promotion.
 - [Sources](references/sources.md): provenance and verification dates.
 
+- [Cast engineering](references/cast-continuity.md): keyed characters and ensemble state.
+- [Environment continuity](references/environment-continuity.md): persistent sets, extras, scene geography and atmosphere.
+- [Composition and style](references/composition-style.md): visual hierarchy, negative space, stylistic range and restraint.
+- [Motion and feedback](references/motion-feedback.md): weight, timing, easing, response, dispersal and sound cues.
+- [Choreography and camera](references/choreography-camera.md): ensemble blocking and dynamic coverage.
+- [Dialogue and performance](references/dialogue-performance.md): speaker, voice and lip sync.
+- [Integrated ensemble case](examples/ensemble-scene.md): three-person scene benchmark.
+
 ## 2. Make a creative blueprint
 For complex projects, internally plan the sequence independent of any model. Establish the dramatic or functional purpose, visual identity, character states and props, spatial relationships, environment, lighting progression, shot sequence, temporal beats, audio and constraints. Distinguish invariants, intentional changes and unspecified details. The blueprint may be prose, a shot table, structured JSON or another suitable format. Do not require every field in simple tasks.
+
+For recurring cast and settings, use versioned registries and shot-local state ledgers. Bind actual approved character/voice/location refs where supported. Direct extras and background activity as part of the scene, keeping world geography and persistent consequences. For multi-actor scenes, assign actions, targets and reactions explicitly, map dialogue to speakers/listeners and reserve real speaking time. Choose native audio or a compatible audio-first/edit path as needed. For each style, design visual and motion grammar, not a stack of aesthetic adjectives. Establish attention hierarchy, negative space or intentional density, and an emotional goal. Add visual and sound effects only if they improve the beat; spectacle is allowed but not mandatory. For consequential motion specify timing/spacing, weight, response, follow-through and decay; synchronize actual sound to actual motion in post when precision matters.
 
 Design each shot from an initial visible state through a clear action and consequence to an intentional end state. A shot should have a dominant purpose. Allow multiple linked actions when the chosen model, time and reference material can support them. Use clear verbs, readable silhouettes, physical or intentionally stylized cause and effect. Camera position, framing, subject motion and camera motion are separate decisions. A cut is not a camera move. Change scale or perspective when motivated by story, not by a mechanical rule.
 
@@ -39,7 +49,7 @@ The creative blueprint is not automatically a generation prompt. Separate the ac
 Use natural language by default; structured plans and JSON are optional. Do not invent API flags, tokens, weights, references, FPS controls or negative-prompt syntax. If the UI exposes settings, do not rely on prose to set them. Treat exact timing as a target, not a guarantee. Use positive desired-state descriptions first. Avoid repeating low-value adjectives, irrelevant background detail and contradictory directions. Do not impose arbitrary word counts or noun limits.
 
 ## 4. Preflight
-Check intent, duration arithmetic, shot boundaries, model/mode limits, start/end continuity, spatial orientation, actor/prop ownership, anatomy, animation medium, lighting continuity, contact and consequences, exact dialogue, and whether any requirement needs a reference or post-production. If a conflict exists, resolve it explicitly or flag it. Protect the most important visual decisions; compress decoration before cutting narrative beats. Prefer a new reference or better staging to piling on corrective words.
+Check identity and speaker attribution, set geometry, extras, visual hierarchy, crowd motion, style drift, weight, causal response, easing, particle decay and audiovisual timing; check intent, duration arithmetic, shot boundaries, model/mode limits, start/end continuity, spatial orientation, actor/prop ownership, anatomy, animation medium, lighting continuity, contact and consequences, exact dialogue, and whether any requirement needs a reference or post-production. If a conflict exists, resolve it explicitly or flag it. Protect the most important visual decisions; compress decoration before cutting narrative beats. Prefer a new reference or better staging to piling on corrective words.
 
 ## 5. Deliver
 Simple request: one paste-ready prompt, with only material settings or asset notes. Complex request: creative direction, selected model/mode, required assets with roles, per-clip settings, copyable prompts, and edit/handoff notes. Separate instructions for human production from text intended for the model. Provide variants only when they explore distinct creative or technical choices. If asked for a prompt alone, avoid an essay. Never claim the generated output is guaranteed.
