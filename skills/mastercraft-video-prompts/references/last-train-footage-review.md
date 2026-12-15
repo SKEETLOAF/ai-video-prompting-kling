@@ -1,6 +1,8 @@
 # The Last Train: inspected footage review (2026-12-15)
 
 ## Evidence and scope
+**Evidence correction (owner follow-up):** The owner suspects that the generation did not use the reference sheets at all. Reinspection shows pointed anime hair rather than textured coils, lighter complexion, diminished goatee and eye bags, grey footwear rather than purple molded shoes, and simplified coat construction. Broad resemblance is explainable by text alone. Actual binding remains unconfirmed; this footage is not evidence of successful image conditioning. Higgsfield's official Kling 4.5 Preview documentation explicitly describes optional start/end frames, not independent References mode. If that was the selected mode, the three sheets could not have been bound as independent character/set references. See the adapter for the source and alternatives.
+
 Owner supplied the actual MP4, 1000002202.mp4, following the 22,000-character host-limit revision and character/environment model-sheet development. Local prompt alternatives: 22K JSON (reported 21,360 characters) and natural-language master (reported 20,345). Which was pasted, actual accepted length, exact reference bindings, model/mode, seed, generation cost and other settings were not confirmed. Source footage itself is not redistributed here. Measured video metadata: 45.041667 s, 848x480, 24 fps H.264; AAC audio track 45.022993 s. Review sampled at 0.75 s across all three sections and measured frame-to-frame reduced-resolution differences; not a human-speed audiovisual viewing or speech transcription. Do not infer successful Japanese dialogue, sync, exact drawing cadence or audio mix from metadata.
 
 ## Observed results vs intended direction
