@@ -42,3 +42,6 @@ Promote a rule only after repeatable evidence within defined model/mode conditio
 | T22 | Restrained vs elaborate effects | same story and choreography | clarity, emotion, appeal, style fit |
 | T23 | Full ensemble scene, repeated across styles | grouped vs separate generation | all cast, set, timing and sound gates |
 Log actual references, host, version, settings, seeds where supported, actor-specific identity and voice, exact transcript, measured AV offset if observable, environment drift, crowd coherence, hierarchy, felt weight, decay, visual appeal, effects appropriateness and cost. Separate subjective reviewer ratings from measurable checks; blind comparisons where practical. Do not equate restrained with always better or flashy with always worse; judge against the brief. Treat scene continuity and wrong speaker as critical failures when story depends on them. Expand after exploratory repeated samples; no fabricated scores.
+
+## v0.4 prompt engineering extension
+See [T24–T35](prompt-research-tests.md) for isolated prompt, asset and feedback experiments. Status unrun.

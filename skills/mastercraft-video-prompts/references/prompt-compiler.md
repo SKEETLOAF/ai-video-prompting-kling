@@ -1,0 +1,46 @@
+# Prompt compiler — from direction to conditioning
+This is a proposed method to operationalize all craft references. It is not a universal prompt syntax. Load only relevant material. Model and host adapter outrank generic advice. Internal structure may be detailed; actual model input need not expose it.
+
+## Phase 1: Extract a shot contract
+For each required beat: intent, must-see visual evidence, starting state, actors/targets, cause, observable event, response, exit state, framing/path, timing, sound, preserved traits and critical errors. Separate MUST (story/identity/action), SHOULD (preferred coverage/feel), FLEX (model may invent), and production-only (exact frame cuts/settings). Do not quietly replace a user MUST with a preference. Priorities are planning labels, not magic model weights.
+
+## Phase 2: Allocate control
+Text: event, actor/target relations, timing, performance, camera, motion, changes, audio and essential invariants.
+Identity/set/style reference: fixed visual facts, geometry, palette and design.
+Start/end/intermediate frames: pose, composition or state milestones. Avoid incompatible frames; specify actual continuous action between milestones, not just a visual dissolve.
+Motion reference/animatic: trajectory, rhythm, blocking or camera if supported. Specify source responsibility and what should NOT transfer. If precise choreography is central, consider a simple previz before text escalation.
+UI/API: actual duration, resolution, aspect, mode, references, audio switch, shot controls. Never invent flags or model syntax. Kling 4 Omni native @ reference labeling is interface-specific; use actual exposed IDs, not illustrative labels.
+Post: exact waveform alignment, typography, frame-accurate edit, grading, audio mix. Give separately.
+
+## Phase 3: Serialize for generation
+A. Simple T2V: subject + setting + visible style, starting action + evolution + result, camera and sound if relevant.
+B. I2V: visible subject motion and order, local motion, camera, preserved visual features only when needed, exit pose. Fix source conflicts before prompt inflation.
+C. Reference-driven: map assets to exact roles and scope; then shot instructions using real handles; avoid redundant or conflicting descriptors.
+D. Multi-shot: shared cast/set/style, explicit shot numbers and durations where supported, one dominant beat each (not necessarily one action), each actor named, camera relation and audio local to the beat. Use a continuity ledger internally. No implicit cuts inside a shot unless desired.
+E. Keyframes: approved start/target state, visible intervening actions and timing, no impossible intermediate geometry. In storyboard mode explicitly specify chronological panels and conversion to full-screen moving shots; use clean artwork and individual frames when the host lacks sheet support.
+F. Dialogue: exact speaker and addressee, line, language, pace, visible mouth behavior and listener reactions; align actual audio in post when needed.
+G. Repair/edit: source, localized change, interval or affected area, preservation conditions. Do not regenerate unaffected footage by default.
+
+## Phase 4: Phrase for observable events
+| Abstract goal | Observable evidence |
+|---|---|
+| Heavy | support compresses, body weight shifts, momentum carries through contact, object settles after resistance |
+| Fast | compact preparation, rapid displacement relative to fixed landmarks, short execution, distinct recovery |
+| Graceful | continuous arcing path, controlled acceleration, soft braking, trailing cloth settles |
+| Tension | held eye-line, pause before speech, asymmetric distance, still background, limited sound |
+| Powerful | clear contact and response, grounded pose, environmental displacement; accent only where justified |
+| Elegant | controlled composition, coherent silhouette/value groups, purposeful negative space and economical motion |
+| Living set | identifiable extras with subordinate routines, layered ambient movement, persistent landmarks |
+| Exact dialogue | named speaker, literal line, pacing and language, quiet listener mouth, clear voice |
+| Clean art style | visible line/shadow/material traits and consistent motion cadence, approved reference |
+
+Use strong actor-action-object clauses; avoid pronouns when two subjects could fit. Distinguish world-space direction and camera-relative direction. Use before/while/after/then only where timing matters. State what moves and what remains still. Specify visual consequences rather than invisible physics values. Do not force every phase or VFX element into every shot. Natural language is sufficient; lists/JSON are appropriate when useful for organization, not as a guaranteed semantic improvement.
+
+## Phase 5: Budget and lint
+Assess independent demands: cast attribution, complex contact, transformation, competing motion, camera path, exact dialogue, cut count, visual novelty, background continuity. This is qualitative risk, not a proven token formula. Preserve MUST constraints; simplify nonessential motion or coverage, not story. If multiple critical high-risk events compete, consider extra reference, smaller unit or model/mode change; do not arbitrarily force one action per clip. Check duration sums, action order, impossible paths, conflicting camera movement, inconsistent state, contradictory color/style, missing references, ambiguous voices, and unsupported controls. Ensure prompts are paste-ready and contain no unresolved placeholders masquerading as actual assets. For missing references give a separate asset plan and a text-only fallback if viable.
+
+## Phase 6: Optimize with output
+Score must-see criteria first. Inspect beginning/middle/end and transitions; review speed, lip sync, continuity and audio. Classify root cause: design, anchor, binding, mode, temporal complexity, wording, rendering or edit. Fix the smallest relevant variable. Retain baseline and actual settings; do not claim successful testing without results. A failed generation does not prove the language was wrong; a good generation does not prove every adjective helped.
+
+## Delivery contract
+For simple request: final prompt and essential settings only. For complex scene: a compact shot/asset plan plus actual per-clip prompts; separate editor notes. For prompt-only request: give only the usable model input unless material limitations require a short note. Never present the internal contract as if it is itself a tested generation input.

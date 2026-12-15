@@ -2,7 +2,7 @@
 name: mastercraft-video-prompts
 description: Create, adapt, critique, and repair AI video generation prompts, especially for Kling text-to-video, image-to-video, Omni references, keyframes, multi-shot cinematic sequences, anime action, character performance, trailers, and video editing.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
   evidence-status: "Documentation-grounded; generation evaluation pending"
 ---
 # Mastercraft
@@ -29,6 +29,10 @@ Load only relevant files:
 - [Dialogue and performance](references/dialogue-performance.md): speaker, voice and lip sync.
 - [Integrated ensemble case](examples/ensemble-scene.md): three-person scene benchmark.
 
+- [Prompt compiler](references/prompt-compiler.md): translate craft into actual model conditioning; required for complex prompts.
+- [Prompt research](research/prompt-engineering.md) and [creator casebook](research/community-prompt-cases.md): evidence and hypotheses, not mandatory magic phrases.
+- [Prompt lab](examples/prompt-compilation-lab.md) and [research tests](evals/prompt-research-tests.md): original patterns and validation.
+
 ## 2. Make a creative blueprint
 For complex projects, internally plan the sequence independent of any model. Establish the dramatic or functional purpose, visual identity, character states and props, spatial relationships, environment, lighting progression, shot sequence, temporal beats, audio and constraints. Distinguish invariants, intentional changes and unspecified details. The blueprint may be prose, a shot table, structured JSON or another suitable format. Do not require every field in simple tasks.
 
@@ -37,7 +41,7 @@ For recurring cast and settings, use versioned registries and shot-local state l
 Design each shot from an initial visible state through a clear action and consequence to an intentional end state. A shot should have a dominant purpose. Allow multiple linked actions when the chosen model, time and reference material can support them. Use clear verbs, readable silhouettes, physical or intentionally stylized cause and effect. Camera position, framing, subject motion and camera motion are separate decisions. A cut is not a camera move. Change scale or perspective when motivated by story, not by a mechanical rule.
 
 ## 3. Compile for the model
-The creative blueprint is not automatically a generation prompt. Separate the actual prompt, interface controls, asset bindings and downstream edit instructions. Choose the smallest reliable generation unit that preserves intent and avoids unnecessary re-rendering.
+Use the prompt compiler: extract observable shot contracts, allocate text vs reference vs keyframes vs settings vs post, then serialize for the actual mode. Preserve MUST constraints and intent during rewriting. Bind each important actor-action-target relation explicitly and express emotional/physical ideas through visible or audible evidence. Resolve contradictory input-image pose before adding words. Use output-based targeted repair and keep baselines. The creative blueprint is not automatically a generation prompt. Separate the actual prompt, interface controls, asset bindings and downstream edit instructions. Choose the smallest reliable generation unit that preserves intent and avoids unnecessary re-rendering.
 - Text-to-video: establish subject, initial scene, action, camera, meaningful style/light, sound if supported, end state.
 - Image-to-video: use the image as the initial visual anchor; focus on movement, direction, speed, camera, changed details and what remains fixed. Re-describe only vulnerable invariants or necessary changes.
 - Reference-to-video: assign each asset a specific responsibility using real interface bindings; describe the movement and relationships not supplied by the assets.

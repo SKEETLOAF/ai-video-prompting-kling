@@ -30,3 +30,6 @@ Next research: official adapters for other video models, cinematography and anim
 - Adobe, foley and sound cue sheets: https://www.adobe.com/creativecloud/video/discover/sfx-for-video
 - Catherine Elwes, Sound chapter abstract (sync, absence, continuity): https://academic.oup.com/columbia-scholarship-online/book/18183/chapter-abstract/176132537 (abstract only).
 Craft principles inform the proposed workflows; none establish empirical success in a particular video model. All new benchmarks remain unrun.
+
+## v0.4 prompting evidence
+See [prompt engineering research](../research/prompt-engineering.md) and [community casebook](../research/community-prompt-cases.md) for official guides, academic papers, source links, creator reception and evidence limits. Community examples are not validated Mastercraft results.
