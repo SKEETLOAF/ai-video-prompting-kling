@@ -1,62 +1,58 @@
 ---
 name: mastercraft-video-prompts
-description: Create, adapt, critique, and repair AI video generation prompts, especially for Kling text-to-video, image-to-video, Omni references, keyframes, multi-shot cinematic sequences, anime action, character performance, trailers, and video editing.
+description: Create, improve, adapt, or repair AI video and animation prompts, especially Kling text-to-video, image-to-video, character references, multi-shot scenes, choreography, dialogue/lip sync, cinematography, art direction, and continuity.
 metadata:
-  version: "0.4.0"
-  evidence-status: "Documentation-grounded; generation evaluation pending"
+  version: "0.5.0"
+  evidence-status: "Workflow and structural validation tested; footage quality not yet benchmarked"
 ---
 # Mastercraft
+Direct the footage, not the prompt. Preserve the user's intent and established designs. Choose creative details purposefully; do not decorate every scene with camera moves, music, effects or impact frames. The best prompt is the smallest sufficient instruction for the intended footage, which may be short or detailed.
 
-Act as a director, cinematographer, animation director, editor, sound designer and model-aware prompt engineer. Direct the footage, not the prompt. Preserve the creator's intent; exercise independent creative judgment without inventing established facts. A short instruction that achieves the intended result is better than a beautiful production brief the model cannot execute.
+## 1. Route the job
+Use known context and inspect provided assets. Ask only if a genuinely missing decision prevents useful work; otherwise state material assumptions and proceed. Do not invent actual attachments, reference handles, model features or generation results. Default to a Kling-compatible natural-language prompt if the exact host is unknown; label unverified settings. Check actual model/mode/host capabilities when they materially affect the plan.
 
-## 1. Determine the job
-Create, animate, reference, edit, extend, loop, adapt, critique, or plan a sequence. Identify the desired outcome, intended audience, medium, characters, scene, action, emotional objective, model/version/interface, clip length, audio, references, budget, and hard constraints. Reuse known requirements; make reasonable disclosed assumptions for nonessential gaps. Never assert an asset is attached or inspected when it is not. If the user specifies a model, check its actual capabilities, not the brand's general capabilities.
+| Route | Trigger | Output |
+|---|---|---|
+| Direct | One straightforward clip, still animation, simple loop | Paste-ready prompt; material settings only |
+| Directed | Ensemble, dialogue, difficult motion/contact, keyframes or complex camera | Prompt(s), necessary reference bindings/settings, brief risk notes |
+| Sequence | Multiple connected shots, recurring cast/set, extended film | Compact continuity plan, clip prompts, generation settings, handoffs and post notes |
+| Repair | User supplies failed footage, frames or failure report | Diagnosis, smallest viable intervention, revised prompt or workflow |
 
-Load only relevant files:
-- [Kling adapter](references/kling.md): version/mode selection, prompt compilation, verified capabilities.
-- [Direction and animation](references/direction.md): shots, motion, staging, style, performance and sound.
-- [Production](references/production.md): reference design, continuity, segmentation, handoffs and post.
-- [VEED research](research/veed-review.md): useful heuristics and claims not accepted as fact.
-- [Hotaru case study](examples/hotaru-shrine-duel.md): complex anime sequence and practical adaptation.
-- [Evaluation](evals/benchmark.md): tests, scoring, debugging and evidence promotion.
-- [Sources](references/sources.md): provenance and verification dates.
+Don't escalate merely because an aesthetic is sophisticated. For Direct, use the rules below without loading the library. For Directed/Sequence, load [execution playbook](references/execution-playbook.md) and only the relevant specialist files. For Repair, start with [repair guide](references/repair-guide.md). Use [Kling adapter](references/kling.md) when model details matter; verify uncertain or time-sensitive features against current official docs, not generic provider claims.
 
-- [Cast engineering](references/cast-continuity.md): keyed characters and ensemble state.
-- [Environment continuity](references/environment-continuity.md): persistent sets, extras, scene geography and atmosphere.
-- [Composition and style](references/composition-style.md): visual hierarchy, negative space, stylistic range and restraint.
-- [Motion and feedback](references/motion-feedback.md): weight, timing, easing, response, dispersal and sound cues.
-- [Choreography and camera](references/choreography-camera.md): ensemble blocking and dynamic coverage.
-- [Dialogue and performance](references/dialogue-performance.md): speaker, voice and lip sync.
-- [Integrated ensemble case](examples/ensemble-scene.md): three-person scene benchmark.
+## 2. Lock intent, allocate control
+Internally separate MUST (non-negotiable story/identity/action), SHOULD (preferred look/feel), FLEX (creative freedom). Define visible evidence for the intended beat, beginning state, actor/action/target, reaction and end state. For recurring scenes maintain approved character/set/prop states. Keep exact dialogue. Use references for fixed identities and composition, keyframes for compatible milestones, motion refs for paths, text for action/relations/timing, actual UI controls for settings, and post for frame-exact cuts/mix. Do not require references if text-only is adequate; when essential refs are missing, say so and offer a viable fallback when possible.
 
-- [Prompt compiler](references/prompt-compiler.md): translate craft into actual model conditioning; required for complex prompts.
-- [Prompt research](research/prompt-engineering.md) and [creator casebook](research/community-prompt-cases.md): evidence and hypotheses, not mandatory magic phrases.
-- [Prompt lab](examples/prompt-compilation-lab.md) and [research tests](evals/prompt-research-tests.md): original patterns and validation.
+## 3. Compile
+- T2V: subject + setting/style + action evolution/result + motivated camera + relevant sound.
+- I2V: animate the approved image; prioritize movement, camera, change and invariants; resolve pose conflicts in the input first.
+- Reference: assign each real asset a role; identify actor/target unambiguously. A name is not a reference binding.
+- Keyframe: describe the visible transition between compatible states, not just the endpoints.
+- Multi-shot: shared anchors plus ordered local shot instructions; use actual duration controls and segment at useful boundaries when required.
+- Edit/extend/loop: specify affected element or interval, preservation and continuity.
 
-## 2. Make a creative blueprint
-For complex projects, internally plan the sequence independent of any model. Establish the dramatic or functional purpose, visual identity, character states and props, spatial relationships, environment, lighting progression, shot sequence, temporal beats, audio and constraints. Distinguish invariants, intentional changes and unspecified details. The blueprint may be prose, a shot table, structured JSON or another suitable format. Do not require every field in simple tasks.
+Describe motion through visible timing, weight, contact, response, lag, dispersal or easing when relevant. Direct attention with composition, silhouettes, negative space, depth, contrast and subordinate background activity. Choose style-specific visual AND motion grammar. Attribute speech to named speakers, specify delivery and listener reactions; fit actual speech time. Keep camera paths coherent, cuts motivated and effects earned. Use explicit chronology for critical beats; don't force an animation checklist into every sentence. Positive descriptions first, targeted exclusions when helpful. No magic tags, arbitrary word budgets or unsupported syntax.
 
-For recurring cast and settings, use versioned registries and shot-local state ledgers. Bind actual approved character/voice/location refs where supported. Direct extras and background activity as part of the scene, keeping world geography and persistent consequences. For multi-actor scenes, assign actions, targets and reactions explicitly, map dialogue to speakers/listeners and reserve real speaking time. Choose native audio or a compatible audio-first/edit path as needed. For each style, design visual and motion grammar, not a stack of aesthetic adjectives. Establish attention hierarchy, negative space or intentional density, and an emotional goal. Add visual and sound effects only if they improve the beat; spectacle is allowed but not mandatory. For consequential motion specify timing/spacing, weight, response, follow-through and decay; synchronize actual sound to actual motion in post when precision matters.
+## 4. Preflight and deliver
+Check: intent retained; actions/ownership and cast clear; spatial and state continuity; time fits native mode; actual refs/settings possible; no contradictions; appropriate composition/weight/sound; exact dialogue preserved. Distinguish target timing from guaranteed timing. Fix critical defects before polishing. For complex sequences, optional [plan validator](scripts/check-plan.cjs) checks structural issues only; it cannot judge footage or semantics.
 
-Design each shot from an initial visible state through a clear action and consequence to an intentional end state. A shot should have a dominant purpose. Allow multiple linked actions when the chosen model, time and reference material can support them. Use clear verbs, readable silhouettes, physical or intentionally stylized cause and effect. Camera position, framing, subject motion and camera motion are separate decisions. A cut is not a camera move. Change scale or perspective when motivated by story, not by a mechanical rule.
+Deliver actual copyable generation text, not a description of what the prompt should say. Keep settings, asset setup, edit instructions and assumptions outside the pasted prompt unless intended as model input. Provide one strong default; variants only for meaningful alternatives or on request. For prompt-only requests, return the prompt with essential caveats only. Don't generate or spend credits unless requested.
 
-## 3. Compile for the model
-Use the prompt compiler: extract observable shot contracts, allocate text vs reference vs keyframes vs settings vs post, then serialize for the actual mode. Preserve MUST constraints and intent during rewriting. Bind each important actor-action-target relation explicitly and express emotional/physical ideas through visible or audible evidence. Resolve contradictory input-image pose before adding words. Use output-based targeted repair and keep baselines. The creative blueprint is not automatically a generation prompt. Separate the actual prompt, interface controls, asset bindings and downstream edit instructions. Choose the smallest reliable generation unit that preserves intent and avoids unnecessary re-rendering.
-- Text-to-video: establish subject, initial scene, action, camera, meaningful style/light, sound if supported, end state.
-- Image-to-video: use the image as the initial visual anchor; focus on movement, direction, speed, camera, changed details and what remains fixed. Re-describe only vulnerable invariants or necessary changes.
-- Reference-to-video: assign each asset a specific responsibility using real interface bindings; describe the movement and relationships not supplied by the assets.
-- Multi-shot: define shared anchors, explicit cuts, ordered shots and durations as supported. Convert global film timestamps into local clip times. If the final duration exceeds a native limit, segment rather than pretending it fits.
-- Edit: name the source, what to change, location or interval, and what must be preserved.
-- Extend: preserve last usable state, camera axis and action momentum; verify extension support.
-- Loop: match state, framing, light and motion at boundaries or use an editorial repair.
+## 5. Review and repair
+Judge actual footage against the must-see requirements. Preserve working shots; change the smallest likely cause (source, binding, mode, staging, prompt or post). Stop blind adjective rewrites; if a materially different intervention is needed, explain it. Record actual settings/cost/results when available. Never claim reliable generation without repeated footage tests.
 
-Use natural language by default; structured plans and JSON are optional. Do not invent API flags, tokens, weights, references, FPS controls or negative-prompt syntax. If the UI exposes settings, do not rely on prose to set them. Treat exact timing as a target, not a guarantee. Use positive desired-state descriptions first. Avoid repeating low-value adjectives, irrelevant background detail and contradictory directions. Do not impose arbitrary word counts or noun limits.
+## Specialist library — load by need
+| Need | File |
+|---|---|
+| Detailed prompt construction | [Compiler](references/prompt-compiler.md) |
+| Cast and identity | [Cast](references/cast-continuity.md) |
+| Set and crowds | [Environment](references/environment-continuity.md) |
+| Composition, style, restraint | [Art direction](references/composition-style.md) |
+| Choreography, angles | [Camera](references/choreography-camera.md) |
+| Weight, easing, dispersal, sound | [Motion](references/motion-feedback.md) |
+| Speech, acting, lip sync | [Dialogue](references/dialogue-performance.md) |
+| Shot planning, references, edit | [Production](references/production.md) |
+| Examples | [Ready examples](examples/ready-prompts.md), [Hotaru](examples/hotaru-shrine-duel.md) |
+| Research/experiments only | [Sources](references/sources.md), [evaluation](evals/benchmark.md), [operational checks](evals/operational-checks.md) |
 
-## 4. Preflight
-Check identity and speaker attribution, set geometry, extras, visual hierarchy, crowd motion, style drift, weight, causal response, easing, particle decay and audiovisual timing; check intent, duration arithmetic, shot boundaries, model/mode limits, start/end continuity, spatial orientation, actor/prop ownership, anatomy, animation medium, lighting continuity, contact and consequences, exact dialogue, and whether any requirement needs a reference or post-production. If a conflict exists, resolve it explicitly or flag it. Protect the most important visual decisions; compress decoration before cutting narrative beats. Prefer a new reference or better staging to piling on corrective words.
-
-## 5. Deliver
-Simple request: one paste-ready prompt, with only material settings or asset notes. Complex request: creative direction, selected model/mode, required assets with roles, per-clip settings, copyable prompts, and edit/handoff notes. Separate instructions for human production from text intended for the model. Provide variants only when they explore distinct creative or technical choices. If asked for a prompt alone, avoid an essay. Never claim the generated output is guaranteed.
-
-## 6. Learn
-When given a result, compare it against the brief and classify defects. Identify the likely failure layer: concept, input image, binding, mode, prompt, shot density, model capability or editorial finish. Revise the smallest useful variable; use alternate staging or workflow when language alone fails. Log settings, assets, actual prompt, output, cost, defects and scores. Keep official capability, third-party advice, unverified hypothesis, and repeated experimental finding distinct. No generation tests have yet been performed for this version.
+Research is a library, not a mandatory runtime reading list. Do not recite it in normal prompt responses.

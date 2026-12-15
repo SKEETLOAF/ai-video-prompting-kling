@@ -1,0 +1,61 @@
+{
+  "status": "draft",
+  "duration_s": 10,
+  "actors": [
+    "Mira",
+    "Ren"
+  ],
+  "required_beats": [
+    "transfer",
+    "answer"
+  ],
+  "assets": [
+    {
+      "id": "cast",
+      "role": "Approved Mira and Ren identity references",
+      "status": "missing"
+    },
+    {
+      "id": "station",
+      "role": "Station geography and lighting reference",
+      "status": "missing"
+    }
+  ],
+  "clips": [
+    {
+      "id": "a",
+      "start_s": 0,
+      "duration_s": 5,
+      "prompt": "Medium-wide shot in a stylized 3D station at dusk. Mira sets the brass compass into Ren's open palm; Ren closes his grip and Mira withdraws. Hold the completed exchange.",
+      "assets": [
+        "cast",
+        "station"
+      ],
+      "beats": [
+        "transfer"
+      ]
+    },
+    {
+      "id": "b",
+      "start_s": 5,
+      "duration_s": 5,
+      "handoff": "Ren owns compass; same set and dusk lighting; reverse angle with matched eyelines.",
+      "prompt": "Reverse medium shot over Mira's shoulder. Ren holds the compass, looks down, then looks at Mira and says in English, 'Now I understand.' Mira listens silently. Hold Ren's expression.",
+      "assets": [
+        "cast",
+        "station"
+      ],
+      "beats": [
+        "answer"
+      ],
+      "dialogue": [
+        {
+          "speaker": "Ren",
+          "text": "Now I understand.",
+          "start_s": 1.5,
+          "end_s": 4
+        }
+      ]
+    }
+  ]
+}

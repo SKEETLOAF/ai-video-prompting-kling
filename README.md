@@ -1,14 +1,20 @@
 # Mastercraft — AI Video Prompt Direction
-
-A Kling-first, model-aware Agent Skill for creative direction, cinematography, animation, sound, reference-driven video and production planning. The goal is usable footage, not verbose prompts.
+A Kling-first, model-aware Agent Skill for video and animation direction. Produce usable prompts, coherent footage and efficient repairs without forcing a production manual onto every request.
 
 ## Use
-Load `skills/mastercraft-video-prompts/SKILL.md` and the references relevant to your task. The skill separates the creative blueprint from the actual model input and production settings. It supports short prompts, complex shot plans and targeted repairs; JSON is optional, never a requirement.
+Load or install the complete `skills/mastercraft-video-prompts/` directory in an Agent Skills-compatible environment. On an assistant without skill loading, provide SKILL.md and the relevant references as context. The core routes simple clips, directed shots, sequences and repairs; it loads specialist guidance only when needed. JSON and scripts are optional. No account access or paid generation is implied.
+- [Core skill](skills/mastercraft-video-prompts/SKILL.md)
+- [Execution playbook](skills/mastercraft-video-prompts/references/execution-playbook.md)
+- [Copyable examples](skills/mastercraft-video-prompts/examples/ready-prompts.md)
+- [Repair guide](skills/mastercraft-video-prompts/references/repair-guide.md)
 
-## Development
-The v0.4 development focuses on Kling 4.0 and 3.0/Omni, while retaining transferable craft principles. Model features vary by endpoint and host. Check the official documentation before generation. Case studies and evaluation plans are research-grounded but not yet generation-tested. No footage or external reference assets are bundled.
+For long structured plans, optional Node.js validation checks duration, shot coverage, required beat assignments, reference status and dialogue windows without any generation. From the skill directory:
+```
+node scripts/selftest.cjs
+node scripts/check-plan.cjs examples/sequence-plan.json
+```
+See [operational checks](skills/mastercraft-video-prompts/evals/operational-checks.md) for format and limits.
 
-The Hotaru shrine duel supplied by the owner is a case study, not a universal template or a verified benchmark. Record repeatable generation results before promoting techniques into hard rules.
-
-## v0.4
-Prompt compiler, public creator casebook, research synthesis, original prompt lab, and expanded evaluation protocol. No generation tests yet.
+## Status
+v0.5.0 — practical routing, smaller runtime core, paste-ready examples, targeted repair and optional structural lint. 22 validation checks passed against the core JavaScript function; CLI wrapper not separately executed. Manual assistant regression suite and all 35 footage benchmarks are pending. The artistic, model and community research remains available in the specialist library. Provider features vary by exact version and host; verify before generation. No footage or external reference assets are bundled.
+The owner-supplied Hotaru sequence is a case study, not a universal template or verified benchmark.

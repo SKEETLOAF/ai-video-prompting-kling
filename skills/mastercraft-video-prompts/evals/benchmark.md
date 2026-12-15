@@ -45,3 +45,6 @@ Log actual references, host, version, settings, seeds where supported, actor-spe
 
 ## v0.4 prompt engineering extension
 See [T24–T35](prompt-research-tests.md) for isolated prompt, asset and feedback experiments. Status unrun.
+
+## v0.5 operational checks
+See [operational checks](operational-checks.md) for structural validator, manual assistant regressions and prioritized footage pilot. The structural tests are separate from the still-unrun T1–T35 generation benchmarks.
