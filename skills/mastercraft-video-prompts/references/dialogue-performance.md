@@ -46,3 +46,6 @@ Japanese lines need Japanese mouth timing. Have a fluent listener check language
 
 ## Checking
 Exact words · right mouth · right voice · listener's mouth still · mouth closes in pauses · face holds its shape on wide vowels. If the voice is right and the mouth is wrong, re-sync. If the mouth is right and the voice is wrong, replace the audio. Only regenerate when both are wrong.
+
+## Subtitle delivery and project preferences
+For Roddy's Drive anime scenes, the requested default is native Japanese dialogue with English subtitles, unless the specific brief changes it. Do not impose a generic no-subtitles constraint. Keep the Japanese spoken words and English translation separate, with speaker and cue windows. Prefer exact subtitle overlays in post when spelling, translation, readability or timing matter; native generated text is a draft option only if the selected model can render it reliably. Use a readable modest white sans-serif with thin dark outline, bottom-center within safe margins, at most two lines, timed to actual audible phrases; no duplicate Japanese/English voices. Avoid covering crucial hand/prop contact. Supply SRT or cue text when requested or useful; label predicted timing as provisional until audio is heard. Subtitle translation is not additional spoken dialogue. Other projects follow their own language/subtitle requirements.
