@@ -2,7 +2,7 @@
 name: mastercraft-video-prompts
 description: Create, improve, adapt, or repair AI video and animation prompts, especially Kling text-to-video, image-to-video, character references, multi-shot scenes, choreography, dialogue/lip sync, cinematography, art direction, and continuity.
 metadata:
-  version: "0.5.0"
+  version: "0.5.1"
   evidence-status: "Workflow and structural validation tested; footage quality not yet benchmarked"
 ---
 # Mastercraft
@@ -33,6 +33,8 @@ Internally separate MUST (non-negotiable story/identity/action), SHOULD (preferr
 
 Describe motion through visible timing, weight, contact, response, lag, dispersal or easing when relevant. Direct attention with composition, silhouettes, negative space, depth, contrast and subordinate background activity. Choose style-specific visual AND motion grammar. Attribute speech to named speakers, specify delivery and listener reactions; fit actual speech time. Keep camera paths coherent, cuts motivated and effects earned. Use explicit chronology for critical beats; don't force an animation checklist into every sentence. Positive descriptions first, targeted exclusions when helpful. No magic tags, arbitrary word budgets or unsupported syntax.
 
+For reference-driven scenes, let actual approved images carry stable visual facts; text specifies asset ownership, vulnerable identity distinctions, performance and authorized changes. Without usable references, give sufficient original design and set direction. For sequences, keep shared invariants once, local shot action/response and a compact persistent-state log. Choose sustained or rapid coverage according to dramatic intent, not a fixed shot count. Modulate acting, drawing cadence, camera, effects and sound together; preserve causal motion and sound across cuts. Never mistake JSON organization for native model control.
+
 ## 4. Preflight and deliver
 Check: intent retained; actions/ownership and cast clear; spatial and state continuity; time fits native mode; actual refs/settings possible; no contradictions; appropriate composition/weight/sound; exact dialogue preserved. Distinguish target timing from guaranteed timing. Fix critical defects before polishing. For complex sequences, optional [plan validator](scripts/check-plan.cjs) checks structural issues only; it cannot judge footage or semantics.
 
@@ -53,6 +55,7 @@ Judge actual footage against the must-see requirements. Preserve working shots; 
 | Speech, acting, lip sync | [Dialogue](references/dialogue-performance.md) |
 | Shot planning, references, edit | [Production](references/production.md) |
 | Examples | [Ready examples](examples/ready-prompts.md), [Hotaru](examples/hotaru-shrine-duel.md) |
+| Reference-conditioned animation and reported lessons | [Prompt studies](references/reference-conditioned-animation-studies.md) |
 | Research/experiments only | [Sources](references/sources.md), [evaluation](evals/benchmark.md), [operational checks](evals/operational-checks.md) |
 
 Research is a library, not a mandatory runtime reading list. Do not recite it in normal prompt responses.
