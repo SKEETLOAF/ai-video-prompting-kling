@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: kling3-japanese-argument
+expected_outcome: |
+  A Kling 3.0 Omni prompt within its 3,072-character limit (2,500 advised), with named Japanese lines in quotes that fit 15 s, subtext played through behaviour rather than stated emotion, shot durations summing to 15 s, and enough text-only design for both characters.

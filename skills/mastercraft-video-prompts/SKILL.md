@@ -1,62 +1,89 @@
 ---
 name: mastercraft-video-prompts
-description: Create, improve, adapt, or repair AI video and animation prompts, especially Kling text-to-video, image-to-video, character references, multi-shot scenes, choreography, dialogue/lip sync, cinematography, art direction, and continuity.
+description: Direct AI video like a filmmaker and write prompts that come out right the first time, for any video generator (HappyWan, Wan, Kling, Seedance, Veo/Gemini Omni, Runway, MiniMax/Hailuo, Luma, LTX, and hosts such as Higgsfield). Covers text-to-video, image-to-video, reference images and Elements, first/last frames, multi-shot scenes, dialogue and lip sync, action and VFX, anime and stylised looks, continuity across clips, prompt length limits, and fixing failed generations. Use whenever someone wants a video prompt written, improved, shortened, translated between models, or repaired, plans a shot list or AI short, attaches character or set references for a video, or asks why a generation went wrong, even if they don't say "prompt".
 metadata:
-  version: "0.5.3"
-  evidence-status: "Workflow and structural validation tested; footage quality not yet benchmarked"
+  version: "0.6.0"
+  evidence-status: "Craft and vendor documentation; structural checks tested; footage benchmarks not yet run"
 ---
 # Mastercraft
-Direct the footage, not the prompt. Preserve the user's intent and established designs. Choose creative details purposefully; do not decorate every scene with camera moves, music, effects or impact frames. The best prompt is the smallest sufficient instruction for the intended footage, which may be short or detailed.
 
-## 1. Route the job
-Use known context and inspect provided assets. Ask only if a genuinely missing decision prevents useful work; otherwise state material assumptions and proceed. Do not invent actual attachments, reference handles, model features or generation results. Default to a Kling-compatible natural-language prompt if the exact host is unknown; label unverified settings. Check actual model/mode/host capabilities when they materially affect the plan.
+Direct the footage; the prompt is how you hand the shot to a crew who takes every word literally. Keep the user's intent and designs. Each detail you add should change what appears on screen. Write the shortest prompt that fully specifies the shot: sometimes one line, sometimes a long multi-shot script.
 
-| Route | Trigger | Output |
+## 1. Read the job
+**Look at what you were given.** Open every attached image, frame or clip before writing. If you can't open one, say so. Never describe an asset you haven't seen.
+
+**Find the model and the site.** Read the adapter in `models/` that matches the model (see [models/index.md](models/index.md)). The site matters too: Higgsfield, for example, has its own limit and its own way of inserting references. If neither model nor site is known, write the portable form described in the index and name what the user should check. Don't invent syntax, limits or features.
+
+**Choose the route.**
+| Route | When | You deliver |
 |---|---|---|
-| Direct | One straightforward clip, still animation, simple loop | Paste-ready prompt; material settings only |
-| Directed | Ensemble, dialogue, difficult motion/contact, keyframes or complex camera | Prompt(s), necessary reference bindings/settings, brief risk notes |
-| Sequence | Multiple connected shots, recurring cast/set, extended film | Compact continuity plan, clip prompts, generation settings, handoffs and post notes |
-| Repair | User supplies failed footage, frames or failure report | Diagnosis, smallest viable intervention, revised prompt or workflow |
+| Direct | One clip, one main action | The prompt, plus settings only if they matter |
+| Directed | Several people, speech, contact, references, keyframes or a demanding camera | Upload table if there are assets, the prompt, two or three risk notes |
+| Sequence | Several connected clips, or longer than the model allows in one clip | Short continuity card, one prompt per clip, settings, joins, edit notes |
+| Repair | A result went wrong | Diagnosis, one change, the corrected prompt in full |
 
-Don't escalate merely because an aesthetic is sophisticated. For Direct, use the rules below without loading the library. For Directed/Sequence, load [execution playbook](references/execution-playbook.md) and only the relevant specialist files. For Repair, start with [repair guide](references/repair-guide.md). Use [Kling adapter](references/kling.md) when model details matter; verify uncertain or time-sensitive features against current official docs, not generic provider claims.
+Ask a question only when a missing answer would waste the user's money. Otherwise make the choice, state it in one line, and go on.
 
-## 2. Lock intent, allocate control
-Internally separate MUST (non-negotiable story/identity/action), SHOULD (preferred look/feel), FLEX (creative freedom). Define visible evidence for the intended beat, beginning state, actor/action/target, reaction and end state. For recurring scenes maintain approved character/set/prop states. Keep exact dialogue. Use references for fixed identities and composition, keyframes for compatible milestones, motion refs for paths, text for action/relations/timing, actual UI controls for settings, and post for frame-exact cuts/mix. Do not require references if text-only is adequate; when essential refs are missing, say so and offer a viable fallback when possible.
+## 2. Plan before writing
+Answer privately:
+1. **Must see/hear.** What has to be on screen or heard for this to have worked?
+2. **Start.** What is on screen at the first frame?
+3. **Change.** What changes, in what order, and what causes it?
+4. **Eye.** Where should the eye be at each moment?
+5. **End.** What is on screen at the end, and does the next shot need it?
 
-## 3. Compile
-- T2V: subject + setting/style + action evolution/result + motivated camera + relevant sound.
-- I2V: animate the approved image; prioritize movement, camera, change and invariants; resolve pose conflicts in the input first.
-- Reference: assign each real asset a role; identify actor/target unambiguously. A name is not a reference binding.
-- Keyframe: describe the visible transition between compatible states, not just the endpoints.
-- Multi-shot: shared anchors plus ordered local shot instructions; use actual duration controls and segment at useful boundaries when required.
-- Edit/extend/loop: specify affected element or interval, preservation and continuity.
+Sort the brief into MUST, SHOULD and FLEX. Then give each fact one carrier: a reference image for looks, a frame for exact compositions, text for change and relations, the tool's settings for duration and ratio, the edit for exact cuts and titles. A fact given to two carriers drifts between them. [compiler.md](references/compiler.md) covers this in depth.
 
-Describe motion through visible timing, weight, contact, response, lag, dispersal or easing when relevant. Direct attention with composition, silhouettes, negative space, depth, contrast and subordinate background activity. Choose style-specific visual AND motion grammar. Attribute speech to named speakers, specify delivery and listener reactions; fit actual speech time. Keep camera paths coherent, cuts motivated and effects earned. Use explicit chronology for critical beats; don't force an animation checklist into every sentence. Positive descriptions first, targeted exclusions when helpful. No magic tags, arbitrary word budgets or unsupported syntax.
+## 3. Write
+- **Order.** Lead with what the shot is about. Usually that is subject and place, then action with its result, camera, look, sound.
+- **Names.** Use names, not pronouns, whenever two people are present. "Ren catches the door with his left hand."
+- **Visible behaviour.** Write what can be filmed, not what is felt. "She sets the cup down very gently" rather than "she is angry".
+- **Motion.** Include preparation, contact and settling. Floaty footage is missing the two ends of a movement.
+- **Camera.** One main move, with start and end framing. A locked camera is a choice, and often the best one.
+- **Light.** A source, its direction, and what stays dark.
+- **Sound.** Specific sounds, said separately from picture. Name the music, or say there is none.
+- **Ending.** End on a held state, so the clip has somewhere to stop.
+- **Exclusions.** Use a few, only for failures that are likely or have happened. Check the adapter: some models prefer them as a closing line, others advise against them.
+- **Settings stay out of the prompt.** Duration, ratio and resolution go in the settings line of your answer. Typed into the prompt they usually do nothing; the adapter says when a model does read them.
+- **Make specific choices.** When the brief leaves room, invent particular choices, not average ones. Words like "cinematic", "epic", "8K" and "masterpiece" take the place of decisions, so replace them with the decision.
 
-For reference-driven scenes, let actual approved images carry stable visual facts; text specifies asset ownership, vulnerable identity distinctions, performance and authorized changes. Without usable references, give sufficient original design and set direction. For sequences, keep shared invariants once, local shot action/response and a compact persistent-state log. Choose sustained or rapid coverage according to dramatic intent, not a fixed shot count. Modulate acting, drawing cadence, camera, effects and sound together; preserve causal motion and sound across cuts. Never mistake JSON organization for native model control.
+**Image to video:** describe the motion, not the picture; the image already carries the looks. **Text only:** describe the design in full, because nothing else will.
 
-## 4. Preflight and deliver
-**Hard prompt ceiling: 20,000 characters per generation input, including whitespace, punctuation, dialogue, reference handles and any serialized prompt formatting.** Use the lower limit if the actual host/model or user requires one; separate character and token limits must both be respected. Count the exact final paste-ready text when a counting tool is available (conservatively use UTF-16 code units); if unavailable, leave generous headroom and do not claim an exact count. The ceiling is not a length target. Prefer the shortest sufficient prompt. Consolidate shared invariants, remove redundant reference descriptions and decorative language, then compact shot-local instructions. Preserve exact dialogue, essential identities, chronology, causal motion, camera, style, sound and continuity. Never truncate mid-instruction or drop a required beat to fit. If necessary, use independently complete prompts for genuinely separate generation jobs; do not bypass a single-job limit by splitting text across fields. Recount after revisions. Keep production notes outside the prompt.
-Check: intent retained; actions/ownership and cast clear; spatial and state continuity; time fits native mode; actual refs/settings possible; no contradictions; appropriate composition/weight/sound; exact dialogue preserved. Distinguish target timing from guaranteed timing. Fix critical defects before polishing. For complex sequences, optional [plan validator](scripts/check-plan.cjs) checks structural issues only; it cannot judge footage or semantics.
+## 4. References
+When the user has images, clips or voices, or a character or place must recur, read [reference-handling.md](references/reference-handling.md). The essentials:
+- Give each asset one role, and say what it must not contribute: "identity only; ignore its pose and background".
+- Declare every asset near the top of the prompt, one line each, where the adapter's prompt shape puts it. After that, write performance, not appearance.
+- Decide whether an image is a reference to be redrawn or the literal first frame. Getting this wrong is the most common failure.
+- Use the handle the model or site actually uses (from the adapter), numbered in upload order. Give the user an upload table so slot numbers match.
+- If a needed reference is missing, offer the still-image prompt that would make one.
 
-Deliver actual copyable generation text, not a description of what the prompt should say. Keep settings, asset setup, edit instructions and assumptions outside the pasted prompt unless intended as model input. Provide one strong default; variants only for meaningful alternatives or on request. For prompt-only requests, return the prompt with essential caveats only. Don't generate or spend credits unless requested.
+## 5. Check before delivering
+- **Length:** count it, and use the smaller of the model's and the site's limits. `node scripts/check-prompt.cjs prompt.txt --model <id> --images N --seconds S` also checks handles, timings and speech length. If you can't run it, stay well under the limit and say the count is estimated. The limit is a ceiling, not a target. Some vendors silently drop text past the limit, so the ending vanishes. With no known limit, keep to the portable form's length in the index.
+- **Load:** does the action fit the seconds? A full physical action takes 2–4 s; speech runs about 2–3 words per second.
+- **Literal reading:** read it as a literal-minded model would. Look for pronouns that could mean two people, metaphors that would be drawn ("her anger explodes"), contradictions with a reference or an earlier shot, two camera moves, handles that are undeclared or unused, and seconds that don't add up.
+- **Integrity:** exact dialogue unchanged, every MUST present, no placeholders left.
 
-## 5. Review and repair
-Judge actual footage against the must-see requirements. Preserve working shots; change the smallest likely cause (source, binding, mode, staging, prompt or post). Stop blind adjective rewrites; if a materially different intervention is needed, explain it. Record actual settings/cost/results when available. Never claim reliable generation without repeated footage tests.
+## 6. Deliver
+Give the prompt in a code block, ready to paste. Settings, upload table and notes go outside it, briefly. Give one strong version; offer alternatives only when they differ in a way the user should choose. Don't spend credits or submit a generation unless asked; prompt writing alone never needs it.
 
-## Specialist library — load by need
+For long sequences, `scripts/check-plan.cjs` validates a JSON shot plan's timing, beats, assets and dialogue windows. [sequence-plan.json](examples/sequence-plan.json) is a sample; [evals/operational-checks.md](evals/operational-checks.md) gives the schema.
+
+## 7. Repair
+Look at the result, find which layer failed (mode, input, binding, length, load, wording, model, post), and change one thing. Give back the whole corrected prompt with a line on what changed. After two failures with the same cause, change method rather than wording. See [repair-guide.md](references/repair-guide.md).
+
+## Library: read only what the job needs
 | Need | File |
 |---|---|
-| Detailed prompt construction | [Compiler](references/prompt-compiler.md) |
-| Cast and identity | [Cast](references/cast-continuity.md) |
-| Set and crowds | [Environment](references/environment-continuity.md) |
-| Composition, style, restraint | [Art direction](references/composition-style.md) |
-| Choreography, angles | [Camera](references/choreography-camera.md) |
-| Weight, easing, dispersal, sound | [Motion](references/motion-feedback.md) |
-| Speech, acting, lip sync | [Dialogue](references/dialogue-performance.md) |
-| Shot planning, references, edit | [Production](references/production.md) |
-| Examples | [Ready examples](examples/ready-prompts.md), [Hotaru](examples/hotaru-shrine-duel.md) |
-| Reference-conditioned animation and reported lessons | [Prompt studies](references/reference-conditioned-animation-studies.md) |
-| Research/experiments only | [Sources](references/sources.md), [evaluation](evals/benchmark.md), [operational checks](evals/operational-checks.md) |
-
-Research is a library, not a mandatory runtime reading list. Do not recite it in normal prompt responses.
+| Planning, control, wording, fitting the limit | [compiler.md](references/compiler.md) |
+| References: roles, preparation, binding, conflicts | [reference-handling.md](references/reference-handling.md) |
+| Camera, lenses, staging, light | [cinematography.md](references/cinematography.md) |
+| Weight, timing, anime motion, VFX, transformations | [animation.md](references/animation.md) |
+| Story shape, cuts, rhythm, splitting into clips | [editing.md](references/editing.md) |
+| Recurring cast and sets, joining clips | [continuity.md](references/continuity.md) |
+| Acting, dialogue, voices, lip sync | [dialogue-performance.md](references/dialogue-performance.md) |
+| Style, composition, colour, avoiding the generic look | [composition-style.md](references/composition-style.md) |
+| Fixing failures | [repair-guide.md](references/repair-guide.md) |
+| A model's syntax and limits | [models/index.md](models/index.md) |
+| Worked examples | [ready-prompts.md](examples/ready-prompts.md), [prompt-compilation-lab.md](examples/prompt-compilation-lab.md), [ensemble-scene.md](examples/ensemble-scene.md), [hotaru-shrine-duel.md](examples/hotaru-shrine-duel.md) |
+| Owner's own reported prompt studies | [reference-conditioned-animation-studies.md](references/reference-conditioned-animation-studies.md) |
+| Sources and research | [sources.md](references/sources.md), [research/](research/) |

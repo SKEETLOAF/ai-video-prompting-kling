@@ -1,0 +1,23 @@
+{
+  "checked": "2026-12-15",
+  "note": "Published limits, except where limit_source says otherwise. A missing field means not documented, not unlimited. A host site can be stricter than the model; when both are known, use the smaller. Confirm in the tool before paid runs. Sources are in each model's .md file.",
+  "models": {
+    "happywan":            {"name": "HappyWan / HappyWan Prime (Alibaba)", "max_prompt_chars": 25000, "overflow": "truncated", "min_seconds": 2, "max_seconds": 45, "max_images": 50, "max_videos": 10, "max_audio": 10},
+    "higgsfield-happywan": {"name": "HappyWan on Higgsfield", "max_prompt_chars": 20000, "limit_source": "owner-observed on the Higgsfield site", "min_seconds": 2, "max_seconds": 45, "max_images": 50, "max_videos": 10, "max_audio": 10},
+    "wan-3.0":             {"name": "Wan 3.0 (Alibaba)", "max_prompt_chars": 20000, "overflow": "truncated", "min_seconds": 2, "max_seconds": 30, "max_images": 10, "max_videos": 5, "max_audio": 5},
+    "kling-4.5-preview":   {"name": "Kling 4.5 Preview", "max_prompt_chars": 52000, "max_prompt_chars_non_english": 22000, "max_prompt_tokens": 16000, "min_seconds": 3, "max_seconds": 45, "max_images": 2, "max_videos": 0, "max_audio": 0},
+    "kling-4.0":           {"name": "Kling 4.0 (incl. Omni reference)", "max_prompt_chars": 26000, "max_prompt_chars_non_english": 11000, "min_seconds": 3, "max_seconds": 30, "max_images": 10, "max_videos": 5, "max_audio": 3},
+    "kling-4.0-flash":     {"name": "Kling 4.0 Flash", "max_prompt_chars": 26000, "max_prompt_chars_non_english": 11000, "min_seconds": 3, "max_seconds": 20, "max_images": 10, "max_videos": 5, "max_audio": 0},
+    "kling-3.0":           {"name": "Kling 3.0 / 3.0 Omni / 3.0 Turbo", "max_prompt_chars": 3072, "advised_chars": 2500, "min_seconds": 3, "max_seconds": 15, "max_images": 7, "max_videos": 1, "max_audio": 0},
+    "seedance-2.5":        {"name": "Seedance 2.5 (ByteDance)", "advised_words": 1000, "min_seconds": 4, "max_seconds": 30, "max_images": 30, "max_videos": 10, "max_audio": 10},
+    "seedance-2.5-flash":  {"name": "Seedance 2.5 Flash", "advised_words": 1000, "min_seconds": 4, "max_seconds": 30, "max_images": 10, "max_videos": 5, "max_audio": 5},
+    "seedance-2.0":        {"name": "Seedance 2.0", "advised_words": 1000, "min_seconds": 4, "max_seconds": 15, "max_images": 9, "max_videos": 3, "max_audio": 3},
+    "veo-3.1":             {"name": "Veo 3.1 (Vertex AI)", "max_prompt_tokens": 1024, "min_seconds": 4, "max_seconds": 8, "max_images": 3, "max_videos": 0, "max_audio": 0},
+    "gemini-omni-flash":   {"name": "Gemini Omni Flash 1.2", "min_seconds": 3, "max_seconds": 15, "max_images": 6, "max_videos": 3, "max_audio": 0},
+    "runway-gen-4.5":      {"name": "Runway Gen-4.5", "max_prompt_chars": 1000, "min_seconds": 2, "max_seconds": 10, "max_images": 1, "max_videos": 0, "max_audio": 0},
+    "runway-aleph-2":      {"name": "Runway Aleph 2.0 (edit)", "max_prompt_chars": 1000, "max_seconds": 30, "max_images": 5, "max_videos": 1, "max_audio": 0},
+    "minimax-h3":          {"name": "MiniMax H3 (formerly Hailuo)", "max_prompt_chars": 7000, "min_seconds": 4, "max_seconds": 15, "max_images": 9, "max_videos": 3, "max_audio": 3},
+    "luma-ray-3.2":        {"name": "Luma Ray 3.2", "max_prompt_chars": 6000, "overflow": "rejected", "min_seconds": 5, "max_seconds": 10, "max_videos": 1, "max_audio": 0},
+    "ltx-2.5":             {"name": "LTX-2.5 (Lightricks, open weights)", "min_seconds": 6, "max_seconds": 20, "max_images": 2, "max_videos": 0, "max_audio": 1}
+  }
+}

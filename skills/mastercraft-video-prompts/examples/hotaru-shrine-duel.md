@@ -35,7 +35,7 @@ Optional approved voices and style anchor. Use native asset handles, not the log
 | 36–41 | Skid, antagonist dissolves | C 6–11 |
 | 41–45 | Quiet close-up | C 11–15 |
 
-3.0/Omni: three 15s sequences as a starting plan; isolate the transformation (5s) and shattering (6s) if native groups lose precision. Full Kling 4.0: possible 20s + 25s partition at the reveal-to-action boundary, or keep the three groups for easier revisions. The 30s native maximum prevents a single 45s generation. Use approved anchors at boundaries and editorial cuts. Select 16:9 in the UI if available; conform to 24fps final delivery if necessary.
+3.0/Omni: three 15s sequences as a starting plan; isolate the transformation (5s) and shattering (6s) if native groups lose precision. Full Kling 4.0: possible 20s + 25s partition at the reveal-to-action boundary, or keep the three groups for easier revisions. The 30s native maximum prevents a single 45s generation. Use approved anchors at boundaries and editorial cuts. Select 16:9 in the UI if available; conform to 24fps final delivery if necessary. Lengths and limits per Kling version are in [models/kling.md](../models/kling.md); check them before planning, since they change.
 
 ## Example compiled prompts
 These are proposed production prompts, not exact API payloads. Apply shared anchors in each group; use the corresponding actual assets and shot-duration controls. If necessary, send each shot independently.

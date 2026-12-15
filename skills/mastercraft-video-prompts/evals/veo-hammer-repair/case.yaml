@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: veo-hammer-repair
+expected_outcome: |
+  A diagnosis naming missing contact, reaction and a camera with no defined path, and a full rewritten Veo prompt that drops empty quality words, stages a visible wind-up, contact and golem reaction with one defined camera path, fits 8 s, and respects Veo's 1,024-token limit and guidance on negatives.

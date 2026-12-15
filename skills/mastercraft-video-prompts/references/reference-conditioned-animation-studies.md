@@ -1,5 +1,7 @@
 # Reference-conditioned animation: owner-reported prompt studies (2026-12-15)
 
+Read this for a long, fast-cut anime action sequence driven by references, or when judging how much of a good result to credit to wording. The general method is in [reference-handling.md](reference-handling.md), [animation.md](animation.md) and [continuity.md](continuity.md).
+
 ## Evidence boundary
 The owner supplied the TOMOE/HAGANE (30 s) and SHIRO/KENJI (45 s) prompts and reported good/decently good results. The latter generation used actual reference images for both characters and the parking deck. Those images, footage, seeds and exact settings have not been supplied to this review. Do not attribute the quality to wording alone, claim an independent footage test, or assume the same reference syntax works across hosts. The earlier Drive teaser's disconnected leaf cut, weak footstep transition, unintended missed slash, excessive cuts and English dub are owner-reported failures.
 

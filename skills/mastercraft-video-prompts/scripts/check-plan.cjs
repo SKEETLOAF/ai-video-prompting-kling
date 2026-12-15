@@ -58,7 +58,8 @@ function validatePlan(plan) {
     if(!str(c.prompt))err("PROMPT",p,"Provide actual paste-ready prompt text.");
     else {
       if (/\{\{[^}]+\}\}|\[INSERT[^\]]*\]|<YOUR_[^>]+>|\[AS ABOVE\]/i.test(c.prompt))err("PLACEHOLDER",p,"Resolve template placeholders before use.");
-      const limit=verified&&Number.isInteger(cap.max_prompt_chars)&&cap.max_prompt_chars>0?Math.min(20000,cap.max_prompt_chars):20000;
+      // Default ceiling 20,000 (the Higgsfield box). A verified model/host limit replaces it, higher or lower.
+      const limit=verified&&Number.isInteger(cap.max_prompt_chars)&&cap.max_prompt_chars>0?cap.max_prompt_chars:20000;
       if(c.prompt.length>limit)err("PROMPT_LENGTH",p+".prompt",`Prompt has ${c.prompt.length} UTF-16 code units; maximum is ${limit}. Compact without dropping required beats or use independent generation jobs.`);
     }
     const used=new Set();

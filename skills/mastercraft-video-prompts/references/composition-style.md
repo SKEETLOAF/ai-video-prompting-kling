@@ -1,10 +1,13 @@
 # Art direction, composition and visual restraint
-Aim for the desired emotional and visual effect, not a universal prettiness score. Design the frame around the main narrative information. Visual weight comes from size, value, saturation, contrast, edge sharpness, motion, isolation and placement; these can reinforce or compete. Do not maximize all of them at once.
+
+Read this when the look itself is the problem: style, frame design, colour, or too much going on. Light and lenses are in [cinematography](cinematography.md).
+
+Aim for the effect the scene needs, not general prettiness. Build the frame around the main story information. Visual weight comes from size, value, saturation, contrast, edge sharpness, motion, isolation and placement. These can reinforce each other or compete, so don't push all of them at once.
 
 ## Design toolkit
 - Hierarchy: choose primary, secondary and tertiary information; let eye-lines, leading lines, movement and contrast guide attention. A speaker or reaction can become the focal point without a cut.
 - Figure/ground and negative space: use clear silhouettes, meaningful empty areas, separation from busy textures, gaze/lead room and quiet framing. Emptiness can create loneliness, suspense, anticipation or scale. Not every frame needs empty space.
-- Balance: symmetrical order or asymmetrical tension, intentional center/thirds/diagonal compositions, contrasting visual masses. Rules of thirds and golden ratios are optional tools, not required overlays.
+- Balance: symmetrical order or asymmetrical tension, intentional center/thirds/diagonal compositions, contrasting visual masses. The rule of thirds and the golden ratio are optional tools, not required overlays.
 - Gestalt-inspired grouping: proximity, similarity, continuity and closure help organize elements. Use them to group crowds, echo motifs or communicate relationships; break grouping deliberately for emphasis.
 - Depth: foreground/midground/background, overlap, perspective, atmospheric separation, parallax and appropriate focus. Do not blur the entire set when architecture is important.
 - Unity/variety: repeated shape language, coherent material and palette, varied scale and rhythm. Warm/cold, complementary or restrained accent palettes should support story; no universal color-emotion mapping.
@@ -27,4 +30,18 @@ Specify medium, shape language, proportions, edge/line behavior, value grouping,
 | Mixed media | clearly assigned layer roles, intentional transitions | arbitrary rendering inconsistency |
 
 ## Restraint and earned spectacle
-Before adding a device, ask what information or feeling it serves, what it competes with, and what the scene loses without it. Camera shake, bloom, speed lines, impact frames, particles, lens effects, color flashes, orchestral hits, slow motion and dramatic angles are options, not default polish. An impact frame may punctuate a decisive beat in stylized animation; unnecessary repeated flashes flatten rhythm and can obscure action. Prefer pose, contact, spacing, contrast and sound first; then add the minimum effects needed. Use negative space, quiet holds and near-silence as active compositional choices. Maximalist briefs are allowed: organize spectacle into layers, dominant beats and readable silhouettes rather than banning it. No fixed quota of effects; assess necessity against the intended aesthetic.
+Before adding a device, ask what it serves, what it competes with, and what the scene loses without it. Camera shake, bloom, speed lines, impact frames, particles, lens effects, colour flashes, orchestral hits, slow motion and dramatic angles are options, not default polish. An impact frame can punctuate one decisive beat; repeated flashes flatten the rhythm and hide the action.
+
+Get pose, contact, spacing, contrast and sound right first, then add the fewest effects that finish the job. Empty space, quiet holds and near-silence are choices too. A maximalist brief is fine: organise the spectacle into layers, dominant beats and readable silhouettes. There is no quota of effects either way; judge each against the look the user wants.
+
+## Colour as a plan
+- Choose one dominant, one support and one accent, and say where the accent is allowed. If red appears only on her scarf, the eye finds her in any frame.
+- Separate by value before hue. Squint: if the subject disappears in greyscale, colour will not save it.
+- Across a sequence, let colour change with the story, with a reason inside the scene. One sentence per shot is enough ("the gold is gone; only the blue is left").
+- Name colours by object and light ("rust-red door in grey morning light") rather than by mood.
+
+## Describing a style without borrowing a name
+Break it into visible decisions and write those: line (weight, colour, broken or closed), shadow (how many tones, hard or soft, what colour), colour (palette, how saturated, where the accent sits), texture (paper, grain, brush), shape (round, angular, long), background (detail against the figures), and movement (smooth, stepped, held). Six concrete traits describe a look better than a title, and leave a result that belongs to the user.
+
+## The generic look, and how to leave it
+Unspecified choices fall to the average: centred figure, teal and orange, rim light, drifting particles, slow push-in, shallow focus, glossy skin. To leave it, decide three things the average would not: an off-centre or obstructed frame, an ordinary and specific object, light from a source with a reason. Surfaces with a history (worn step, mended sleeve) do more than "highly detailed".

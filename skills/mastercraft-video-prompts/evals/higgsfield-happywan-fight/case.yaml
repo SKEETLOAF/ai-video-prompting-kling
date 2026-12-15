@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: higgsfield-happywan-fight
+expected_outcome: |
+  A paste-ready HappyWan prompt for Higgsfield that binds both images with @image handles and clear roles, resolves the photo/daytime conflict with the anime night or rain look, stages a readable 12 s fight with timed shots, stays well under 20,000 characters, and lists the settings and upload order.

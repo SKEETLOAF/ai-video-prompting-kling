@@ -1,25 +1,32 @@
 # Mastercraft — AI Video Prompt Direction
-A Kling-first, model-aware Agent Skill for video and animation direction. Produce usable prompts, coherent footage and efficient repairs without forcing a production manual onto every request.
+A filmmaking skill for AI video generators. It plans the shot, gives each fact the right carrier (reference image, frame, text, setting or edit), and writes a prompt in the form the chosen model expects. Model-neutral core, with adapters for HappyWan/Wan, Kling, Seedance, Gemini Omni/Veo, Runway, MiniMax, Luma and LTX, plus notes on hosts such as Higgsfield.
 
 ## Use
-Load or install the complete `skills/mastercraft-video-prompts/` directory in an Agent Skills-compatible environment. On an assistant without skill loading, provide SKILL.md and the relevant references as context. The core routes simple clips, directed shots, sequences and repairs; it loads specialist guidance only when needed. JSON and scripts are optional. No account access or paid generation is implied.
+Install the whole `skills/mastercraft-video-prompts/` folder in any Agent Skills-compatible tool. Without skill support, give the assistant SKILL.md plus the adapter for your model. It loads craft files only when a job needs them. No account access or paid generation is implied.
 - [Core skill](skills/mastercraft-video-prompts/SKILL.md)
-- [Execution playbook](skills/mastercraft-video-prompts/references/execution-playbook.md)
+- [Model adapters](skills/mastercraft-video-prompts/models/index.md)
+- [Working with references](skills/mastercraft-video-prompts/references/reference-handling.md)
 - [Copyable examples](skills/mastercraft-video-prompts/examples/ready-prompts.md)
 - [Repair guide](skills/mastercraft-video-prompts/references/repair-guide.md)
 
-For long structured plans, optional Node.js validation checks duration, shot coverage, required beat assignments, reference status and dialogue windows without any generation. From the skill directory:
+Optional checks (Node.js, no installs, no network). From the skill directory:
 ```
-node scripts/selftest.cjs
+node scripts/check-prompt.cjs prompt.txt --model higgsfield-happywan --images 2 --seconds 10
 node scripts/check-plan.cjs examples/sequence-plan.json
+node scripts/selftest.cjs && node scripts/selftest-prompt.cjs
 ```
-See [operational checks](skills/mastercraft-video-prompts/evals/operational-checks.md) for format and limits.
+`check-prompt` counts characters against the model's and site's limits, and checks reference handles, shot timings, speech length and leftover placeholders. `check-plan` validates a structured multi-clip plan.
 
 ## Prompt limit
-Every model-facing generation prompt must be at most **20,000 characters** (or a lower applicable host/user limit). This is a ceiling, not a target. Count the complete submitted text; keep non-submitted production notes separate. Preserve all necessary creative direction and use independent generation jobs if genuinely required. The optional validator checks the conservative UTF-16 count.
+Each generation prompt must stay within the smaller of the model's limit and the host's. Published limits per model are in `models/limits.json`; they range from 1,000 characters (Runway) to 52,000 (Kling 4.5 Preview, English). Higgsfield's prompt box was observed at **20,000 characters**, and the plan checker uses that as its ceiling when no verified limit is supplied.
+
+A limit is a ceiling, not a target. For a tool whose limit is unknown, keep the prompt short (about 1,000 characters) until its box is confirmed to take more. Count the complete submitted text and keep production notes out of it. If the direction does not fit, split it into separate generations rather than drop required beats. The checkers count UTF-16 code units, which can differ from a vendor's own count.
 
 ## Status
-v0.5.1 — practical routing, smaller runtime core, paste-ready examples, targeted repair and optional structural lint. 22 validation checks passed against the core JavaScript function; CLI wrapper not separately executed. Manual assistant regression suite and all 35 footage benchmarks are pending. The artistic, model and community research remains available in the specialist library. Provider features vary by exact version and host; verify before generation. No footage or external reference assets are bundled.
-The owner-supplied Hotaru sequence and [reference-conditioned animation studies](skills/mastercraft-video-prompts/references/reference-conditioned-animation-studies.md) are case studies, not universal templates or independently verified footage benchmarks. v0.5.1 adds reference-aware compilation, shot-state logs and scene-specific rhythm/modulation; no new footage or structural test run is claimed.
+v0.6.0. The skill is now model-neutral: adapters for each model and host, a reference-handling guide, rewritten craft references (cinematography, animation, editing, continuity, acting), a prompt checker and per-model limits. It was compared against v0.5.3 on test prompts.
 
- v0.5.3 adds the hard prompt ceiling and eight additional structural regression cases; no change to the existing artistic framework or claim of footage validation.
+Tested: the checkers' own logic (`selftest.cjs`, 30 checks; `selftest-prompt.cjs`, 22 tests). Not tested: the 35 footage benchmarks (T1–T35) are unrun, and the manual assistant regression cases in `evals/` are pending. Vendor features vary by exact version and host, so verify before a paid run. No footage or reference assets are bundled.
+
+The owner-supplied Hotaru sequence and [reference-conditioned animation studies](skills/mastercraft-video-prompts/references/reference-conditioned-animation-studies.md) are case studies, not universal templates or independently verified footage benchmarks.
+
+Earlier versions: v0.5.x added practical routing, a smaller core, paste-ready examples, targeted repair, the plan checker, reference-aware compilation, shot-state logs and the 20,000-character ceiling.

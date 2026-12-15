@@ -111,7 +111,7 @@ for(const [name,size,expected] of [["below",19999,false],["at",20000,false],["ab
   assert.equal(validatePlan(p).some(x=>x.code==="PROMPT_LENGTH"),expected,name);count++;
 }
 const stricter=clone(valid);stricter.capabilities.max_prompt_chars=100;stricter.clips[0].prompt="a".repeat(101);assert.ok(validatePlan(stricter).some(x=>x.code==="PROMPT_LENGTH"));count++;
-const looser=clone(valid);looser.capabilities.max_prompt_chars=30000;looser.clips[0].prompt="a".repeat(20001);assert.ok(validatePlan(looser).some(x=>x.code==="PROMPT_LENGTH"));count++;
+const looser=clone(valid);looser.capabilities.max_prompt_chars=30000;looser.clips[0].prompt="a".repeat(20001);assert.ok(!validatePlan(looser).some(x=>x.code==="PROMPT_LENGTH"));looser.clips[0].prompt="a".repeat(30001);assert.ok(validatePlan(looser).some(x=>x.code==="PROMPT_LENGTH"));count++;
 const unicode=clone(valid);unicode.clips[0].prompt="😀".repeat(10000)+"a";assert.ok(validatePlan(unicode).some(x=>x.code==="PROMPT_LENGTH"));count++;
 const invalidLimit=clone(valid);invalidLimit.capabilities.max_prompt_chars=0;assert.ok(validatePlan(invalidLimit).some(x=>x.code==="CAPABILITY_VALUE"));count++;
 const separate=clone(valid);separate.clips.forEach(c=>c.prompt="a".repeat(20000));assert.ok(!validatePlan(separate).some(x=>x.code==="PROMPT_LENGTH"));count++;

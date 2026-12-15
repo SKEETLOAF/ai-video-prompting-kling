@@ -1,10 +1,11 @@
-# v0.5 operational validation
+# Operational checks
 Two distinct evaluations: structural plan lint and assistant behavior/footage evaluation. Neither lint nor a well-written prompt proves animation quality.
 
 ## Run the optional local validator
 From skill directory, Node.js (no package install):
 ```
 node scripts/selftest.cjs
+node scripts/selftest-prompt.cjs
 node scripts/check-plan.cjs examples/sequence-plan.json
 ```
 Exit codes: 0 no structural errors (warnings possible); 1 structural errors; 2 file/JSON/usage failure. The sample is a draft with intentionally missing assets and unknown native limits, so warnings are correct. Mark a plan ready only after required refs exist. No service calls or credits are used.
@@ -31,4 +32,14 @@ Plan shape: status draft/ready; final duration_s; actors (IDs); required_beats (
 Run these in a fresh skill-enabled conversation and compare the response against criteria, without exposing the expected output to the test assistant. Include real generated footage later using benchmark.md and prompt-research-tests.md. Start with a small pilot: one Direct I2V case, one ensemble/dialogue case, one weighted motion case, one scene continuity case, then scale as results justify. Preserve all output attempts and credits; no fake scores. 
 
 ## v0.5.3 prompt ceiling
-Each `clips[].prompt` is checked against 20,000 UTF-16 code units, or a lower verified `capabilities.max_prompt_chars` positive integer. That field is optional and cannot raise the Mastercraft ceiling. Supply the exact combined text for a generation input, including shared text and any pasted JSON; the validator cannot reconstruct external fields or verify the provider's counting convention/token limit. Eight additional regression cases cover below/at/above the ceiling, stricter/looser host limits, supplementary Unicode, invalid limits, and independent jobs. These are structural checks, not footage tests.
+Each `clips[].prompt` is checked against 20,000 UTF-16 code units by default. A verified `capabilities.max_prompt_chars` (a positive integer) replaces that default, whether lower or higher; this changed in v0.6. Supply the exact combined text for a generation input, including shared text and any pasted JSON; the validator cannot reconstruct external fields or verify the provider's counting convention/token limit. Eight additional regression cases cover below/at/above the ceiling, stricter/looser host limits, supplementary Unicode, invalid limits, and independent jobs. These are structural checks, not footage tests.
+
+## v0.6 prompt checker
+`node scripts/check-prompt.cjs prompt.txt [--model id] [--limit n] [--images n] [--videos n] [--audio n] [--seconds n]` checks one paste-ready prompt:
+- Length against the smaller of the model's limit (`models/limits.json`) and `--limit`. For Kling it also applies the separate English and non-English limits.
+- Reference handles against the number of attached files: `@image1`, `Image 1`, `图片1` and similar.
+- Shot time ranges for order, gaps and overrun.
+- Quoted speech against the clip length.
+- Unfilled placeholders, and words that carry no visual information.
+
+Exit 1 means at least one error. `node scripts/selftest-prompt.cjs` runs 22 regression tests. The plan checker's ceiling now defaults to 20,000 characters, and a verified model limit replaces it in either direction.
