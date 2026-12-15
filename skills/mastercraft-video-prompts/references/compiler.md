@@ -61,13 +61,16 @@ A setting typed into the prompt usually does nothing. Put it in the settings lin
 
 **Specifics the brief did not supply.** Choose them; that is the job. Prefer the particular to the expected: not "a mysterious stranger in a dark alley" but someone with a reason to be there and one object that raises a question. Mention big assumptions in a line outside the prompt.
 
+## Visual direction translation (when required)
+Choose the desired attention path, then express it as observable framing, staging and change. For optics describe camera distance and visible perspective/focus; for light specify source, direction, shadow, reach and any response; for aesthetics choose coherent value/palette/material/line and motion traits. Use an intentional visual motif or production detail only when it serves the story. Translate visual metaphors into concrete pictures rather than literal effects. Do not load or paste every discipline. See [advanced camera](advanced-camera.md), [lighting and grade](lighting-grade.md), [visual storytelling](visual-storytelling.md) and [worked examples](../examples/visual-direction-lab.md). Leave exact optical settings or final grading to supported controls/post.
+
 ## 4. Match the load to the time
 Read the action aloud with a stopwatch in mind. One full physical action takes 2–4 seconds. A spoken English line runs about 2–3 words per second with feeling. If the list does not fit, models skip the middle or speed everything up.
 
 What raises the risk of failure: two people touching, hands with small objects, exact speech during movement, more than two named faces, reflections, readable text, full-body turns, many cuts. With three or more of these in one shot, use a reference, simplify what is not a MUST, or split. A hard unbroken shot may be the whole point of the brief. In that case keep it, and warn once.
 
 ## 5. Fit the limit
-The limit belongs to the model and to the host site, and they can differ. Use the smaller. See [models/index.md](../models/index.md). If neither is known, keep to the portable form's length given there until the user confirms the box takes more. Over-long prompts are sometimes rejected and sometimes cut off silently, which is worse, because the ending simply vanishes.
+Use the smallest applicable limit: the owner's 20,000-character hard ceiling, the model's limit and the host site's limit. A separate token limit must also be satisfied. See [models/index.md](../models/index.md). If neither is known, keep to the portable form's length given there until the user confirms the box takes more. Over-long prompts are sometimes rejected and sometimes cut off silently, which is worse, because the ending simply vanishes.
 
 Count the exact final text, including handles and line breaks:
 ```

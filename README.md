@@ -30,3 +30,6 @@ Tested: the checkers' own logic (`selftest.cjs`, 30 checks; `selftest-prompt.cjs
 The owner-supplied Hotaru sequence and [reference-conditioned animation studies](skills/mastercraft-video-prompts/references/reference-conditioned-animation-studies.md) are case studies, not universal templates or independently verified footage benchmarks.
 
 Earlier versions: v0.5.x added practical routing, a smaller core, paste-ready examples, targeted repair, the plan checker, reference-aware compilation, shot-state logs and the 20,000-character ceiling.
+
+## v0.6.1 — visual direction knowledge patch
+Advanced optics and camera choreography, lighting and grading, visual storytelling and production design. Specialist references, six practical example groups and ten proposed visual evaluations. See [update readiness](skills/mastercraft-video-prompts/research/visual-direction-update.md). The owner’s 20,000-character maximum is explicitly retained in the core/compiler; stricter model and host limits apply. Model adapters and validation code are unchanged in this patch. No new footage tests.

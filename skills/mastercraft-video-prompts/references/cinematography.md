@@ -74,3 +74,5 @@ Describe the source, its direction, and what it leaves dark. "Cinematic lighting
 "Cinematic", "epic", "dynamic camera", "award-winning", "8K", "shot on ARRI". They are not harmful so much as empty: each takes the place of a decision. Replace them with the size, height, path, light direction or cut you meant.
 
 Director, studio and franchise names have the same problem, plus rights issues. Decode the name into its visible habits (flat frontal symmetry, pastel blocks, lateral tracks) and write those.
+
+For demanding optics, continuous camera paths, eye trace and advanced coverage, read [advanced-camera.md](advanced-camera.md). For complex light, atmosphere and colour finish, read [lighting-grade.md](lighting-grade.md). The one-main-move recommendation is a default, not a ban on purposeful continuous compound movement.

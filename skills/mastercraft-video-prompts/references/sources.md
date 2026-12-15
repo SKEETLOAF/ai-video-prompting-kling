@@ -54,3 +54,22 @@ Not verified at source:
 - Alibaba's original HappyWan prompt document. It was relayed through third-party guides.
 - Runway's longer help-centre guides. Automated reading was blocked.
 - The 20,000-character Higgsfield limit. The owner saw it on the site; no Higgsfield page states it.
+
+## v0.6.1 visual direction research (2026-12-15)
+Public HTML sources consulted; academic chapter summaries/abstracts only where full text was inaccessible.
+- Nikon, Understanding Focal Length: https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-focal-length
+- Nikon photography glossary: https://www.nikonusa.com/redirect/en/learn-and-explore/photography-glossary/r/1/perspective-control.html
+- ARRI Signature Prime lenses: https://www.arri.com/en/cine-lenses/signature-lenses/signature-primes-zooms/signature-primes
+- ARRI Master Anamorphics: https://www.arri.com/en/cine-lenses/arri-zeiss-fujinon-lenses/master-anamorphics
+- ARRI Impression Filters FAQ: https://www.arri.com/en/cine-lenses/signature-lenses/impression-filters/impression-filters-faq
+- Russell Sharman, Moving Pictures, Cinematography: https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/Moving_Pictures_-_An_Introduction_to_Cinema_%28Sharman%29/01%253A_An_Introduction_to_Cinema/01.5%253A_Cinematography
+- Blender Volume Scatter: https://docs.blender.org/manual/en/4.4/render/shader_nodes/shader/volume_scatter.html
+- Blender Volumes: https://docs.blender.org/manual/en/4.1/render/materials/components/volume.html
+- Adobe colour correction and grading: https://www.adobe.com/creativecloud/video/discover/video-color-correction.html
+- Adobe matching clips: https://www.adobe.com/learn/premiere-pro/web/color-correct-travel-video?ntd=1
+- Color Finale film emulation: https://docs.colorfinale.com/color-finale/inspector/film-emulation/
+- Kelly Gordon Brine, Shot Composition Basics (abstract): https://academic.oup.com/book/39668/chapter-abstract/339654550
+- Andrew Dix, Seeing Film: Mise-en-scène (summary): https://www.cambridge.org/core/books/abs/beginning-film-studies-second-edition/italicseeing-filmitalic-miseenscene/159D0ABB39DFCDD99E7BCAF32E42DD99
+- Peter Markham, Screen Language (abstract): https://academic.oup.com/book/55131/chapter-abstract/425272916
+- StudioBinder blocking/staging article: https://www.studiobinder.com/blog/blocking-and-staging-scenes/
+The prompt translations, examples and test design are original Mastercraft proposals. Source-backed physical/artistic principles are not proof of video model compliance.

@@ -45,3 +45,5 @@ Break it into visible decisions and write those: line (weight, colour, broken or
 
 ## The generic look, and how to leave it
 Unspecified choices fall to the average: centred figure, teal and orange, rim light, drifting particles, slow push-in, shallow focus, glossy skin. To leave it, decide three things the average would not: an off-centre or obstructed frame, an ordinary and specific object, light from a source with a reason. Surfaces with a history (worn step, mended sleeve) do more than "highly detailed".
+
+For visual poetry, motifs, subtext and authored production design, see [visual-storytelling.md](visual-storytelling.md). For atmosphere and tonal/colour finish, see [lighting-grade.md](lighting-grade.md). Palette ratios are options, not rules; use as many hues as the intended look needs, while preserving hierarchy.

@@ -48,3 +48,6 @@ See [T24–T35](prompt-research-tests.md) for isolated prompt, asset and feedbac
 
 ## v0.5 operational checks
 See [operational checks](operational-checks.md) for structural validator, manual assistant regressions and prioritized footage pilot. The structural tests are separate from the still-unrun T1–T35 generation benchmarks.
+
+## v0.6.1 visual direction extension
+See [T36–T45](visual-direction-tests.md) for advanced optics, lighting, camera choreography, atmosphere, grading and narrative image tests. All unrun.
