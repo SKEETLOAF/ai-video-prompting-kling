@@ -36,3 +36,6 @@ Advanced optics and camera choreography, lighting and grading, visual storytelli
 
 ## v0.6.2 — expressive animation case-study patch
 Five owner-reported prompt cases, expressive animation guidance, stateful choreography and flexible camera/cadence rules. See [casebook](skills/mastercraft-video-prompts/research/owner-animation-casebook.md) and [operational reference](skills/mastercraft-video-prompts/references/expressive-animation.md). No new footage benchmarks. The 20,000-character ceiling remains unchanged.
+
+## v0.7.0 — Director, Storyboard and Animation Authenticity
+Integrated directorial judgment, optional manga and cinematic boards, key-pose references, storyboard-to-video mapping, and drawn-motion diagnostics. Added a worked example and seven proposed generation comparisons (T46–T52). Current limit policy: use the lower applicable model/host/user limit; 20,000 applies to the owner-reported Higgsfield box, not universally. No paid generations or new footage benchmarks in this release.

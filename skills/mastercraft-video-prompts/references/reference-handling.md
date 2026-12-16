@@ -133,3 +133,5 @@ Advice to the user: restyle the portrait first as a painted anime sheet on plain
 Night, after rain. Wide shot from the far platform, camera still. Mira enters from the left between the columns, hands in her coat pockets, walking at the pace of [Video 1]. Her reflection breaks in each puddle as she steps through it. Under the clock she slows, looks up, and stops; the coat swings forward once and settles. The clock's lit face is the brightest thing in the frame. Footsteps on wet stone, a distant train, no music.
 ```
 Replace the bracketed labels with the model's real handles before delivering.
+
+A manga storyboard is an optional sequence/composition/pose reference, not automatically the final style or literal first frame. Declare its limited role and actual binding; use clean crops or compatible keyframes if page layout leaks. See [storyboard-engine.md](storyboard-engine.md).

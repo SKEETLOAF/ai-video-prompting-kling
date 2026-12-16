@@ -43,3 +43,6 @@ Each `clips[].prompt` is checked against 20,000 UTF-16 code units by default. A 
 - Unfilled placeholders, and words that carry no visual information.
 
 Exit 1 means at least one error. `node scripts/selftest-prompt.cjs` runs 22 regression tests. The plan checker's ceiling now defaults to 20,000 characters, and a verified model limit replaces it in either direction.
+
+## v0.7.0 policy clarification
+Use model-specific limits and the lower applicable host/user cap. The owner's 20,000-character Higgsfield limit is not universal; the plan checker defaults to 20,000 only when no verified limit is supplied. Prior global ceiling wording describes the earlier release and is superseded. Prompt checker uses its model table and explicit --limit; unknown model/host requires verification and conservative portable prompting. No new footage tests.

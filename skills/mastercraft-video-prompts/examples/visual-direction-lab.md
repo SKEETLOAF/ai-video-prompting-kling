@@ -1,5 +1,5 @@
 # Visual direction lab
-Original paste-ready examples for adaptation, not tested generations. Choose a supported duration and mode; use actual refs/handles if applicable. Do not paste production notes into the prompt. No generation job exceeds the user's 20,000-character ceiling or a lower model/site limit.
+Original paste-ready examples for adaptation, not tested generations. Choose a supported duration and mode; use actual refs/handles if applicable. Do not paste production notes into the prompt. No generation job exceeds the applicable model, site and user limits.
 
 ## A. Lens and depth (same action, two approaches)
 A woman crosses an empty railway platform and stops when she hears a voice.

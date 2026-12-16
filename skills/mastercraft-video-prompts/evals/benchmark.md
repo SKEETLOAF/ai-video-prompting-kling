@@ -51,3 +51,6 @@ See [operational checks](operational-checks.md) for structural validator, manual
 
 ## v0.6.1 visual direction extension
 See [T36–T45](visual-direction-tests.md) for advanced optics, lighting, camera choreography, atmosphere, grading and narrative image tests. All unrun.
+
+## v0.7.0 Director and storyboard extension
+See [T46–T52](director-storyboard-tests.md). All unrun.

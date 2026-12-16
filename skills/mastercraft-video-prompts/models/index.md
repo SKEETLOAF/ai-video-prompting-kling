@@ -36,3 +36,5 @@ The same model on a different website can have a shorter prompt limit, fewer ref
 Prompt limits are in [limits.json](limits.json), which `scripts/check-prompt.cjs` reads. Each adapter gives the source. Where a model says nothing about over-length text, assume it may be cut off silently.
 
 With no verified limit, `scripts/check-plan.cjs` falls back to 20,000 characters as a hard ceiling. That is a backstop, not advice to write that much.
+
+Policy clarification (v0.7.0): 20,000 is the owner-reported Higgsfield ceiling, not a universal limit. Other models/hosts may have higher or lower verified caps. A user-specified stricter cap still applies. Count the exact submitted input; token limits are separate.

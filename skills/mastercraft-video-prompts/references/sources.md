@@ -76,3 +76,6 @@ The prompt translations, examples and test design are original Mastercraft propo
 
 ## v0.6.2 owner-supplied case studies
 U2–U6: classroom fight, ocean adventure, samurai snack reversal, goose versus lizard, Ryuga versus Zero (HappyWan). Original prompts supplied in chat, reported good outputs; footage, reference assets and run settings not supplied for these cases. See [casebook](../research/owner-animation-casebook.md) for text-grounded observations, ambiguities and proposed transfers. No new external research or generation tests in this patch.
+
+## v0.7.0 owner workflow evidence
+Owner-uploaded manga-to-anime demonstration (2026-12-16), inspected contact sheet, plus owner report that the last fight felt CGI-like. The latter footage was not inspected for this release. The new Director, Storyboard and Animation Authenticity methods are proposed operational practices, not new measured generation results.

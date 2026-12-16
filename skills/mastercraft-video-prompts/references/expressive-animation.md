@@ -15,4 +15,6 @@ Give each material a shape vocabulary and motion behavior: e.g. flat water plane
 
 ## Long scene: reusable rules plus local exceptions
 Keep shared cast/set/style, ability restrictions, fixed landmarks and world-space light once. Track shot-range state privately: positions, facing, props and counts, injuries/damage, visibility, active effects, speaker, and any one-time action. Within the final prompt repeat only vulnerable state at the cut where it matters. Distinguish temporary effects from permanent change. An explicit contradiction cannot be solved by more prose: reconcile the intended outcome or mark the ambiguity. If a shot includes several fast actions, prioritize the ones that must be legible, use actual reference controls when possible, and check timing; don't arbitrarily impose a slow action cadence on stylized rapid motion.
-Use the actual model/host syntax and the smallest of 20,000 characters or any applicable lower limits. This is not a mandatory template. A simple motion request may need none of the extra structure.
+Use the actual model/host syntax and the smallest applicable model, host and user limits (20,000 for the owner-reported Higgsfield box). This is not a mandatory template. A simple motion request may need none of the extra structure.
+
+For board-assisted pose direction see [storyboard-engine.md](storyboard-engine.md); for unwanted CGI-like motion see [animation-authenticity.md](animation-authenticity.md).
