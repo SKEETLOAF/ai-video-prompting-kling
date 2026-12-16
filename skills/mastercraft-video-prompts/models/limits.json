@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "note": "Published limits, except where limit_source says otherwise. A missing field means not documented, not unlimited. A host site can be stricter than the model; when both are known, use the smaller. Confirm in the tool before paid runs. Sources are in each model's .md file.",
   "models": {
     "happywan":            {"name": "HappyWan / HappyWan Prime (Alibaba)", "max_prompt_chars": 25000, "overflow": "truncated", "min_seconds": 2, "max_seconds": 45, "max_images": 50, "max_videos": 10, "max_audio": 10},
@@ -12,12 +12,13 @@
     "seedance-2.5":        {"name": "Seedance 2.5 (ByteDance)", "advised_words": 1000, "min_seconds": 4, "max_seconds": 30, "max_images": 30, "max_videos": 10, "max_audio": 10},
     "seedance-2.5-flash":  {"name": "Seedance 2.5 Flash", "advised_words": 1000, "min_seconds": 4, "max_seconds": 30, "max_images": 10, "max_videos": 5, "max_audio": 5},
     "seedance-2.0":        {"name": "Seedance 2.0", "advised_words": 1000, "min_seconds": 4, "max_seconds": 15, "max_images": 9, "max_videos": 3, "max_audio": 3},
-    "veo-3.1":             {"name": "Veo 3.1 (Vertex AI)", "max_prompt_tokens": 1024, "min_seconds": 4, "max_seconds": 8, "max_images": 3, "max_videos": 0, "max_audio": 0},
+    "veo-3.1":             {"name": "Veo 3.1 (Vertex AI)", "max_prompt_tokens": 1024, "limit_source": "documented for the retired Gemini API preview; Vertex states none, kept as a safe ceiling", "min_seconds": 4, "max_seconds": 8, "max_images": 3, "max_videos": 0, "max_audio": 0},
     "gemini-omni-flash":   {"name": "Gemini Omni Flash 1.2", "min_seconds": 3, "max_seconds": 15, "max_images": 6, "max_videos": 3, "max_audio": 0},
     "runway-gen-4.5":      {"name": "Runway Gen-4.5", "max_prompt_chars": 1000, "min_seconds": 2, "max_seconds": 10, "max_images": 1, "max_videos": 0, "max_audio": 0},
     "runway-aleph-2":      {"name": "Runway Aleph 2.0 (edit)", "max_prompt_chars": 1000, "max_seconds": 30, "max_images": 5, "max_videos": 1, "max_audio": 0},
     "minimax-h3":          {"name": "MiniMax H3 (formerly Hailuo)", "max_prompt_chars": 7000, "min_seconds": 4, "max_seconds": 15, "max_images": 9, "max_videos": 3, "max_audio": 3},
+    "minimax-h3-max":      {"name": "MiniMax H3 Max", "max_prompt_chars": 50000, "min_seconds": 5, "max_seconds": 15, "max_images": 9, "max_videos": 3, "max_audio": 3},
     "luma-ray-3.2":        {"name": "Luma Ray 3.2", "max_prompt_chars": 6000, "overflow": "rejected", "min_seconds": 5, "max_seconds": 10, "max_videos": 1, "max_audio": 0},
-    "ltx-2.5":             {"name": "LTX-2.5 (Lightricks, open weights)", "min_seconds": 6, "max_seconds": 20, "max_images": 2, "max_videos": 0, "max_audio": 1}
+    "ltx-2.5":             {"name": "LTX-2.5 Fast (Lightricks, open weights; Pro is 6-10 s)", "limit_source": "image and audio counts not stated in the docs", "min_seconds": 6, "max_seconds": 20, "max_images": 2, "max_videos": 0, "max_audio": 1}
   }
 }

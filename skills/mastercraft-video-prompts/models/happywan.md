@@ -1,10 +1,10 @@
 # HappyWan (Alibaba), and Wan 3.0
 
-**Versions.** `happywan`, and `happywan-prime`: faster, same features. Some sites call it "Wan 4.0"; Alibaba doesn't.
+**Versions.** `happywan`, `happywan-prime` and `happywan-prime-us`. Only the Prime versions offer 4K (and HDR). Some sites call it "Wan 4.0"; Alibaba doesn't.
 
 **Modes.** Text, first/last frame, reference, edit, extend.
 
-**Length.** 2–45 s, or "auto" (the model chooses). Output 480p, 720p or 1080p.
+**Length.** 2–45 s, or "auto" (the model chooses). Output 480p, 720p or 1080p; 4K on Prime only.
 
 **Prompt limit.**
 - Alibaba: 25,000 characters. **Anything past that is silently cut off.**
@@ -19,12 +19,12 @@
 - First/last frames can't be mixed with references in one job. Workaround: upload the frame as a reference and write "Use @Image1 as the first frame".
 
 ## Prompt shape
-The structure Alibaba recommends, as relayed by guides (the original document was not readable to us):
+Alibaba's official prompt guide gives the formula "Overview + Reference mapping + Overall setup + Shots":
 1. One-line overview of the clip.
 2. Reference map: one line per asset, saying what it owns.
 3. Overall setup: style, place, light, sound world.
 4. Timed shots.
-5. Closing exclusions.
+5. Closing exclusions (our addition, e.g. "no subtitles", which the guide itself uses).
 
 Example map line, from Higgsfield's guide: `@image1: character reference; owns face, body and costume.`
 
@@ -35,13 +35,13 @@ Example map line, from Higgsfield's guide: `@image1: character reference; owns f
 
 ## Speech and sound
 - Plain double quotes for speech work.
-- Alibaba's guide, as relayed by third parties, uses:
-  - `「 」` for dialogue
+- Alibaba's official guide uses:
+  - `" "` for dialogue
+  - `"< >"` for vocal cues (sighs, laughs)
   - `{ }` for sound effects
-  - `「< >」` for vocal cues
-  - `" "` for on-screen text
-- Use `「 」` when a prompt has both speech and on-screen text, so the speech isn't drawn as captions.
-- At most about 2.5 English words per second; too many words gets lines dropped.
+  - subtitles: the text in `" "` with its position stated; write "no subtitles" to leave them out
+- Name the speaker before each line, so speech isn't drawn as captions.
+- The guide's ceiling is 5 English words (10 Chinese characters) per second. Natural delivery is closer to 2.5 words per second, so write to that and treat 5 as the hard limit.
 - There is no negative-prompt field. Put exclusions in the last line: "No music, no subtitles."
 
 ## Known problems
@@ -68,8 +68,8 @@ Rain on concrete, distant traffic, the creak of the door. No music, no subtitles
 ## Wan 3.0
 - Versions: `wan3.0-video`, `wan3.0-video-prime`.
 - 2–30 s. Prompt limit 20,000 characters; overflow is cut off.
-- References: 10 images, 5 videos, 5 audio.
+- References: 10 images, 5 videos, 5 audio; reference video and audio are each capped at 15 s in total.
 - Same `Image N` naming. Shots as `Shot 1 [0-3s]`.
 - Speech: `she whispers: "..."`. "Generate single shot" prevents cuts; "No background music." silences the score.
 
-Sources: Alibaba Model Studio HappyWan API reference and Wan 3.0 API reference and prompt guide (official); Higgsfield HappyWan guide (host); Runware, Segmind and OpenArt guides (third-party, the authors' own tests). Checked 2026-12-15.
+Sources: Alibaba Model Studio HappyWan API reference and HappyWan prompt guide (https://www.alibabacloud.com/help/en/model-studio/happywan-video-generation-prompt-guide, updated 2026-12-11), Wan 3.0 API reference and prompt guide (official); Higgsfield HappyWan guide (host); Runware, Segmind and OpenArt guides (third-party, the authors' own tests). Checked 2026-12-15; symbols and speech rate re-checked against the official guide 2026-12-16. One third-party mirror reports a 26,000-character prompt being rejected rather than cut, so stay under the limit either way.

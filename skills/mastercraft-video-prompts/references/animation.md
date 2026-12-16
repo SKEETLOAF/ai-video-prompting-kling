@@ -7,7 +7,7 @@ For the beat that matters, know the chain, then write the links the audience mus
 
 intention → preparation → launch → path → contact or turn → reaction → settling → what is now different
 
-Animators call the preparation *anticipation* and the settling *follow-through*. Generators tend to give you the path and skip both ends. The ends are where weight lives. If a movement feels floaty, look at preparation and settling before you touch the path.
+Animators call the preparation *anticipation*; the settling at the end is *follow-through and settle*. Generators tend to give you the path and skip both ends. The ends are where weight lives. If a movement feels floaty, look at preparation and settling before you touch the path.
 
 ## Timing and spacing
 **Timing** is how long. **Spacing** is how far the thing travels between drawings. Two actions can take the same time and feel opposite.
@@ -16,7 +16,7 @@ Animators call the preparation *anticipation* and the settling *follow-through*.
 |---|---|---|
 | Heavy | Slow to start, hard to stop | "strains, then it shifts; it keeps going a step after she stops pushing" |
 | Snappy | Long hold, one or two widely spaced in-betweens, arrival, hold | "holds low, then is simply there, arm extended" |
-| Floating | Even, bunched close at the top of the arc | "hangs at the top of the jump before dropping" |
+| Floating | Bunched close at the top of the arc | "hangs at the top of the jump before dropping" |
 | Mechanical | Constant speed, abrupt stops | "turns at one speed and stops dead" |
 | Elastic | Overshoots, returns, smaller each time | "swings past, back, and settles in two smaller sways" |
 | Exhausted | Late starts, incomplete actions | "lifts the sword halfway, lets it drop" |
@@ -34,14 +34,14 @@ Weight is visible in the support, not the object. Choose one or two:
 "Feet stay planted while she pushes" is also the best wording against foot sliding.
 
 ## Overlap and follow-through
-Parts arrive at different times. Hips lead, chest follows, head last; hair, cloth and straps keep going after the body stops and settle after it. One line is enough: "She stops; the coat swings past her knees and falls still." Heavier material lags longer and swings fewer times.
+Parts arrive at different times. Often the hips lead, the chest follows and the head comes last; hair, cloth and straps keep going after the body stops and settle after it. One line is enough: "She stops; the coat swings past her knees and falls still." Heavier material lags longer and swings fewer times.
 
 ## Drawn animation
-Playback rate and drawing rate differ. A 24 fps clip with a new drawing every second frame is "on twos"; every third, "on threes". Anime mixes rates, often threes for acting and ones or twos for fast action. Limited drawing with strong poses gives it its snap, and full smoothness is often what makes AI anime look wrong.
+Playback rate and drawing rate differ. A 24 fps clip with a new drawing every second frame is "on twos"; every third, "on threes". Anime mixes rates, often threes for acting and ones or twos for fast action. Limited drawing with strong poses gives it its snap; uniformly smooth in-betweening is a common reason AI anime reads as 3D.
 
 - **Ask for the visible effect:** "held key poses with quick, sparse in-betweens; the camera glides smoothly while the character moves in steps". Models rarely obey an exact count, and post-production can reduce frames if it must be exact.
 - **Smears:** for one or two drawings, a fast limb becomes a stretched shape or repeated edges along its path, then is crisp again. Use selectively at the fastest moments; do not force a fixed count.
-- **Impact frames:** one or two frames of stark inverted or high-contrast drawing at contact. A punctuation mark: reserve for selected beats, with frequency determined by the intended animation grammar; no universal quota.
+- **Impact frames:** a few frames of stark inverted or high-contrast drawing at contact. A punctuation mark: reserve for selected beats, with frequency determined by the intended animation grammar; no universal quota.
 - **Holds:** stillness before and after makes speed readable. Keep something alive in a hold: breath, hair, drifting ash.
 - **Line and shadow:** state line weight, number of shadow tones and whether shadow edges are hard. That holds the look better than "anime style".
 - **Background versus character:** painted, softer sets behind clean-lined figures. Say so, or the two merge into one rendering.

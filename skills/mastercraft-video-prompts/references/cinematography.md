@@ -15,7 +15,7 @@ If you can't say what a camera move reveals or presses on, write a locked camera
 Vague camera prompts mix these up. Decide each one; write only those that matter.
 
 1. **Size** – how much of the body: extreme wide (place), wide (whole figure), medium (waist up), close-up (face), extreme close-up (eye, hand, object), insert (a detail that carries plot).
-2. **Position** – height and side: eye level is neutral; low gives mass or threat; high gives exposure or pattern; overhead turns people into design; a canted frame says something is wrong and wears out fast.
+2. **Position** – height and side. Common readings, not rules: eye level is neutral; low gives mass or threat; high gives exposure or pattern; overhead turns people into design; a canted frame says something is wrong and wears out fast.
 3. **Perspective** – how space behaves. Wide-angle close to the subject stretches depth, enlarges near hands, speeds up motion toward the lens. Long-lens from far away stacks layers, flattens distance, makes someone run without getting nearer. Write the effect ("the street compressed behind her, traffic stacked like a wall") along with the term; models follow the visible effect more reliably than a millimetre figure.
 4. **Movement** – path, speed, start and end framing.
 5. **Focus** – deep (everything is evidence), shallow (only this matters), or a rack from one thing to another at a named moment.
@@ -25,7 +25,7 @@ Vague camera prompts mix these up. Decide each one; write only those that matter
 |---|---|---|---|
 | Locked | Only the subject moves | Performance, comedy, dread, composition | Nothing in frame changes |
 | Slow push-in | Frame tightens, background loses importance | A realisation, pressure | Used on every shot |
-| Zoom | Frame magnifies from a fixed spot; no parallax, space flattens | A sudden notice, surveillance, a period feel | Written when a push-in was meant: say whether the camera travels |
+| Zoom | Frame magnifies from a fixed spot; no parallax; perspective is unchanged, only enlarged | A sudden notice, surveillance, a period feel | Written when a push-in was meant: say whether the camera travels |
 | Pull-back | Context arrives around the subject | Reveal of scale or isolation | There is nothing to reveal |
 | Pan / tilt | Pivot from one spot | Linking two things, following a look | Confused with a track: no parallax in a pan |
 | Lateral track | Foreground slides past faster than background | Travel, parallel lives | Foreground is empty, so speed disappears |
@@ -36,7 +36,7 @@ Vague camera prompts mix these up. Decide each one; write only those that matter
 | Whip pan | Blur that lands on a new subject | Transfer of energy, hidden cut | Landing subject not named |
 | Dolly zoom | Subject stays the same size, background swells or shrinks | One moment of vertigo | Used twice |
 
-One main move per shot. Give the start and end: "from a wide of the platform to her hands on the rail". An end framing stops the drift models add when they run out of instruction. To be sure of stillness, say so plainly: "The camera stays fixed throughout."
+By default, one main move per shot; a compound path is fine when it is one coherent journey (see advanced-camera.md). Give the start and end: "from a wide of the platform to her hands on the rail". An end framing stops the drift models add when they run out of instruction. To be sure of stillness, say so plainly: "The camera stays fixed throughout."
 
 ## Keep space readable
 - **Axis.** Draw a line between two people, or along the direction of travel. Stay on one side of it and left stays left. Cross it only where the audience can see the crossing, through a neutral shot on the line, or when disorientation is the point.
@@ -49,12 +49,14 @@ Where people stand is already the drama.
 - **Distance** tells the relationship; a change in distance is the event. Write who closes it.
 - **Height** – sitting, standing, a step up – tells who holds power. Let it change when power does.
 - **Depth** lets two things happen at once: she reads the letter in front, he leaves behind her, out of focus. This replaces a cut.
-- **Turning away** is stronger than a sad face. So is a person who stops doing a small task.
+- **Turning away** often says more than a sad face. So is a person who stops doing a small task.
 - **Silhouette.** The key pose should read as a black shape: limbs clear of the torso, weapon or prop against a plain part of the background.
 - For fights and crowds, write a beat list first: who starts, what it does to whom, how they answer, where everyone ends. One clear exchange with a consequence beats five blurred ones.
 
 ## Light
 Describe the source, its direction, and what it leaves dark. "Cinematic lighting" names none of those.
+
+Common conventions, to break when the story asks:
 
 | Want | Write |
 |---|---|
@@ -65,7 +67,7 @@ Describe the source, its direction, and what it leaves dark. "Cinematic lighting
 | Night that still reads | Cool ambient, one warm source, wet surfaces to carry it |
 | Wonder | The subject brighter than anything near it, light spilling onto faces that look at it |
 
-- **Contrast is mood.** The gap between the lit side and the shadow side sets it: nearly even light feels open or bland; a face with one side lost feels divided.
+- **Contrast shapes mood.** The gap between the lit side and the shadow side sets it: nearly even light feels open or bland; a face with one side lost feels divided.
 - **Motivate changes.** If light shifts, show why: a passing train, a door, cloud, a blast. An effect that glows must light the things near it, with its own colour and falloff. That single line does more for believable VFX than a list of particles.
 - **Keep the key side across cuts.** If the window is on her left in the wide, it is on her left in the close-up.
 - **Time of day is angle and colour,** not only a name: "low sun from the right, long shadows toward us".

@@ -17,10 +17,10 @@ Put the strongest image where it can be seen: after a quiet beat, with nothing e
 ## Does this need a cut?
 Cut when the next view gives new information, a new feeling, or a needed jump in time. Stay when the performance or the continuous effort is the point. A cut that repeats the same information from another angle spends time and risks continuity.
 
-Every cut is also a technical cost: the model must rebuild faces, set and light. Two fewer cuts often improves a generated scene more than any wording.
+Every cut is also a technical cost: the model must rebuild faces, set and light. In practice, removing a cut or two often helps a generated scene more than rewording.
 
 ## Order of priorities
-A cut serves six things, most important first: emotion, story, rhythm, where the eye is looking, screen direction, exact physical continuity. When it can't serve all six, give up from the end of the list. This is the editor Walter Murch's ordering, paraphrased. A small prop mismatch survives a cut that lands emotionally.
+A cut serves six things, most important first: emotion, story, rhythm, where the eye is looking, the two-dimensional plane of the screen (screen direction), three-dimensional space (where people are in the room). When it can't serve all six, give up from the end of the list. This is the editor Walter Murch's ordering, paraphrased. A small prop mismatch survives a cut that lands emotionally.
 
 ## Cuts worth asking for
 | Cut | How to write it | Use |
@@ -45,7 +45,7 @@ Plan seconds from what must be read:
 - Wide with new geography: 3–4 s
 - Line of dialogue: the spoken time plus a breath on each side
 
-Below about one second, many generators drop or merge shots. For faster cutting, generate longer and trim.
+Very short shots (around a second or less) are often dropped or merged by generators; this is field experience, not a documented limit. For faster cutting, generate longer and trim.
 
 ## Writing the shot list for a model
 Put shared facts once (cast, place, light, style), then one block per shot:

@@ -25,9 +25,9 @@ The Gemini API shut down Veo 3.1 Preview on 2026-10-22. New work there uses **Ge
 - There is no negative field. Short exclusions ("No dialogue.") are recommended for Omni.
 
 ## Veo 3.1 (Vertex: `veo-3.1-generate-001`, `-fast-`, `-lite-`)
-**Length.** 4, 6 or 8 s; reference mode is 8 s only. Extend adds 7 s per step, up to 20 steps.
+**Length.** 4, 6 or 8 s; reference mode is 8 s only. Extend (Vertex) takes a 1–30 s input and adds 7 s, up to 37 s in total.
 
-**Prompt limit.** 1,024 tokens, roughly 4,000 English characters.
+**Prompt limit.** Google documented 1,024 tokens (about 4,000 English characters) for the Gemini API preview, which shut down on 2026-10-22. The Vertex pages state no limit; 1,024 tokens stays as a safe working ceiling.
 
 **References.** Up to 3 images, named in words: "Using the provided images for the detective and the office...".
 
@@ -39,6 +39,6 @@ The Gemini API shut down Veo 3.1 Preview on 2026-10-22. New work there uses **Ge
 - Speech: `A woman says, "We have to leave."`
 - Prefixes `SFX:` and `Ambient noise:`.
 
-**Exclusions.** Avoid "no" and "don't" in the prompt; Google's guide says to describe the scene positively. Where a negative-prompt field exists (some hosts, such as Runway, offer one), list the unwanted things as nouns: "subtitles, watermark".
+**Exclusions.** Avoid "no" and "don't" in the prompt; Google's guide says to describe the scene positively. Vertex's Veo API has a `negativePrompt` field, and some hosts expose it; list the unwanted things there as nouns: "subtitles, watermark".
 
 Sources: Google AI Studio video and Omni docs, Vertex AI Veo 3.1 docs, Google Cloud Veo 3.1 prompting guide, DeepMind Omni prompt guide (all official). Checked 2026-12-15.
