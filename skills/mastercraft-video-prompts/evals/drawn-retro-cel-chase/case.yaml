@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: drawn-retro-cel-chase
+expected_outcome: |
+  A Seedance 2.5 prompt that decodes the 80s cel-animation request into visible traits instead of naming the film, covering painted backgrounds, cel shading, drawn light trails and glows, film grain or cel-era texture, and a bike with weight; it avoids copying the film's iconic bike or characters and states that choice.

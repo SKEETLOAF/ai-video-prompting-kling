@@ -1,4 +1,4 @@
-# Director / storyboard / animation-authenticity evaluation
+# Director / storyboard / drawn-animation evaluation
 Proposed, unrun footage comparisons. Use existing benchmark protocol; retain all runs, actual settings/refs, credit cost and usable seconds. Match source identity/set, intended action and duration where possible.
 | ID | Test | Check |
 |---|---|---|

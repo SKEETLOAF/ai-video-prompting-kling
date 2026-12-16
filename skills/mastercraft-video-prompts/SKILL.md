@@ -2,7 +2,7 @@
 name: mastercraft-video-prompts
 description: Direct AI video like a filmmaker and write prompts that come out right the first time, for any video generator (HappyWan, Wan, Kling, Seedance, Veo/Gemini Omni, Runway, MiniMax/Hailuo, Luma, LTX, and hosts such as Higgsfield). Covers text-to-video, image-to-video, reference images and Elements, first/last frames, multi-shot scenes, dialogue and lip sync, action and VFX, anime and stylised looks, continuity across clips, prompt length limits, and fixing failed generations. Use whenever someone wants a video prompt written, improved, shortened, translated between models, or repaired, plans a manga storyboard, directs a scene, plans a shot list or AI short, attaches character or set references for a video, or asks why a generation went wrong, even if they don't say "prompt".
 metadata:
-  version: "0.7.0"
+  version: "0.8.0"
   evidence-status: "Craft and vendor documentation; structural checks tested; footage benchmarks not yet run"
 ---
 # Mastercraft
@@ -26,7 +26,7 @@ Direct the footage; the prompt is how you hand the shot to a crew who takes ever
 
 Ask a question only when a missing answer would waste the user's money. Otherwise make the choice, state it in one line, and go on.
 
-For Director and Storyboard routes read [director.md](references/director.md) and, when needed, [storyboard-engine.md](references/storyboard-engine.md). For unwanted CGI-like motion or drawn-animation direction read [animation-authenticity.md](references/animation-authenticity.md). Use Critic/Repair to assess actual footage; separate observations from reports and hypotheses. Do not require storyboards for simple clips.
+For Director and Storyboard routes read [director.md](references/director.md) and, when needed, [storyboard-engine.md](references/storyboard-engine.md). For any hand-drawn target (anime, cel, sakuga, ink, classic 2D), or footage that looks like 3D or AI, read [drawn-animation.md](references/drawn-animation.md) before writing. Use Critic/Repair to assess actual footage; separate observations from reports and hypotheses. Do not require storyboards for simple clips.
 
 ## 2. Plan before writing
 Answer privately:
@@ -80,7 +80,7 @@ Look at the result, find which layer failed (mode, input, binding, length, load,
 |---|---|
 | Director and coordinated production | [director.md](references/director.md) |
 | Manga boards, key poses, reference mapping | [storyboard-engine.md](references/storyboard-engine.md) |
-| Hand-drawn animation authenticity | [animation-authenticity.md](references/animation-authenticity.md) |
+| Hand-drawn animation: acting, timing, drawn effects, cel look, decoding named styles, repair | [drawn-animation.md](references/drawn-animation.md) |
 | Planning, control, wording, fitting the limit | [compiler.md](references/compiler.md) |
 | References: roles, preparation, binding, conflicts | [reference-handling.md](references/reference-handling.md) |
 | Camera, lenses, staging, light | [cinematography.md](references/cinematography.md) |

@@ -39,3 +39,9 @@ Five owner-reported prompt cases, expressive animation guidance, stateful choreo
 
 ## v0.7.0 — Director, Storyboard and Animation Authenticity
 Integrated directorial judgment, optional manga and cinematic boards, key-pose references, storyboard-to-video mapping, and drawn-motion diagnostics. Added a worked example and seven proposed generation comparisons (T46–T52). Current limit policy: use the lower applicable model/host/user limit; 20,000 applies to the owner-reported Higgsfield box, not universally. No paid generations or new footage benchmarks in this release.
+
+## v0.8.0 — Hand-drawn animation at feature level, and a fact-check
+- New `references/drawn-animation.md` (replaces `animation-authenticity.md`): what acclaimed drawn work decides at each production stage, acting registers, holds and snaps, drawn effects (smoke, fire, water, debris, explosions, ink), cel colour and shadow, painted backgrounds and cel-era compositing, decoding named styles into visible traits, a pre-handover checklist, a production pass (keys as stills, several takes, step-printing in post), grading and repair. Sourced; unsourced items are marked.
+- New `examples/drawn-animation-showcase.md`: everyday acting, a drawn water effect, elastic comedy.
+- Fact-check of v0.7.0 against vendor docs: HappyWan's official prompt guide (dialogue and vocal-cue symbols, 5 words/s ceiling, Prime 4K), Veo extend and negativePrompt, MiniMax H3 Max, Luma and LTX durations, and source attributions in the craft files.
+- Tests: three hand-drawn briefs against v0.7.0. Checks 15/15 vs 14/15; a blind judge preferred v0.8 on two of three. The judge's critiques became the checklist and production pass. No footage generated.

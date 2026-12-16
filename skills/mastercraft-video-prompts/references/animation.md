@@ -40,7 +40,7 @@ Parts arrive at different times. Often the hips lead, the chest follows and the 
 Playback rate and drawing rate differ. A 24 fps clip with a new drawing every second frame is "on twos"; every third, "on threes". Anime mixes rates, often threes for acting and ones or twos for fast action. Limited drawing with strong poses gives it its snap; uniformly smooth in-betweening is a common reason AI anime reads as 3D.
 
 - **Ask for the visible effect:** "held key poses with quick, sparse in-betweens; the camera glides smoothly while the character moves in steps". Models rarely obey an exact count, and post-production can reduce frames if it must be exact.
-- **Smears:** for one or two drawings, a fast limb becomes a stretched shape or repeated edges along its path, then is crisp again. Use selectively at the fastest moments; do not force a fixed count.
+- **Smears:** for one frame or a few, a fast limb becomes a stretched shape or repeated edges along its path, then is crisp again. Use selectively at the fastest moments; do not force a fixed count.
 - **Impact frames:** a few frames of stark inverted or high-contrast drawing at contact. A punctuation mark: reserve for selected beats, with frequency determined by the intended animation grammar; no universal quota.
 - **Holds:** stillness before and after makes speed readable. Keep something alive in a hold: breath, hair, drifting ash.
 - **Line and shadow:** state line weight, number of shadow tones and whether shadow edges are hard. That holds the look better than "anime style".
@@ -77,9 +77,8 @@ Watch once at speed for feel. Then step through the key moment:
 
 Fix pose and spacing first, reaction second, effects last.
 
-## Repairing the cel-shaded 3D cutscene look
-Separate rendering from motion. Flat color over rigid rotating volumes still reads as 3D. For hand-drawn anime direct changing silhouette and drawn perspective at meaningful poses, controlled contours and shape-based shadows, distinct anticipations/contacts/recoveries, selective holds on twos or threes and brief ones or drawn smears when needed. Redraw features as heads turn; avoid uniform mechanical interpolation, locked facial masks and rigid cloth. A multiplane track can preserve depth without a continuous synthetic orbit: foreground occluders travel faster than painted midground and distant layers; perspective redraws only as needed. Do not forbid smooth camera motion when the shot needs it, or mechanically drop frames to disguise poor poses. In review distinguish art surface, pose changes, spacing, camera and light; diagnose visual resemblance to 3D without claiming access to the model's actual renderer. The Last Train is a single observed draft, not proof of any particular cadence or model implementation.
+## Hand-drawn work
+For drawn animation at a high level (acting registers, holds and snaps, drawn effects, cel colour, painted backgrounds, decoding named styles, repairing the 3D look) read [drawn-animation.md](drawn-animation.md).
 
 For character-specific timing, deliberate off-model deformation, material-specific drawing grammar, and exceptions/return to model, see [expressive-animation.md](expressive-animation.md). The owner-reported examples span hand-drawn and stylized 3D; treat exact drawing/impact counts as targets, not verified frame control.
 
-For a dedicated drawn-animation diagnostic and storyboard-assisted pose workflow see [animation-authenticity.md](animation-authenticity.md). Avoid reducing frame rate as a substitute for good poses and timing.

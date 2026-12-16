@@ -95,4 +95,4 @@ That last question finds metaphors. "Her anger explodes" can produce an explosio
 
 For high-style or dense timed animation, use [expressive animation](expressive-animation.md) to encode rendering, motion, character-specific objectives and stateful choreography; the [owner casebook](../research/owner-animation-casebook.md) gives examples. Rapid stylized actions may be shorter than ordinary-motion timing estimates. Inspect event density rather than enforce a fixed seconds-per-action rule. Treat a continuous scene as distinct from one unbroken shot.
 
-When directing a scene consult [Director](director.md); for additional visual conditioning see [Storyboard engine](storyboard-engine.md). For hand-drawn rendering and motion quality consult [Animation authenticity](animation-authenticity.md). A storyboard establishes states; text still directs motion between them.
+When directing a scene consult [Director](director.md); for additional visual conditioning see [Storyboard engine](storyboard-engine.md). For hand-drawn rendering and motion quality consult [Drawn animation](drawn-animation.md). A storyboard establishes states; text still directs motion between them.
