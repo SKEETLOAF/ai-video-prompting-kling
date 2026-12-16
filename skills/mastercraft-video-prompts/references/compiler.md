@@ -78,7 +78,7 @@ node scripts/check-prompt.cjs prompt.txt --model happywan --images 2 --seconds 1
 ```
 Without a way to run it, stay well under and say the count is an estimate.
 
-**The limit is not a target.** Vendors with very large limits still warn that detail gets ignored in long prompts. A single shot seldom needs more than 150 words. Long prompts are justified by more shots, not by more adjectives.
+**The limit is not a target.** Vendors with very large limits still warn that detail gets ignored in long prompts. A simple shot often needs far fewer words than a dense scene. Long prompts are justified by necessary design, action, timing or continuity information, not by adjectives.
 
 To shorten, in this order: planning notes; facts stated twice; looks already covered by a reference; decorative adjectives; optional effects. Keep exact dialogue, who does what, and the ending. If it still does not fit, make it two generations.
 
@@ -87,8 +87,10 @@ Before delivering, read the prompt with no memory of the brief.
 - Could any pronoun mean two people?
 - Is each handle declared, used, and real?
 - Does anything contradict a reference, or an earlier shot?
-- Is the camera asked to do two things?
+- Does the camera path contain conflicting instructions, rather than a coherent compound move?
 - Do the seconds add up?
 - What would this produce if every sentence were taken literally?
 
 That last question finds metaphors. "Her anger explodes" can produce an explosion.
+
+For high-style or dense timed animation, use [expressive animation](expressive-animation.md) to encode rendering, motion, character-specific objectives and stateful choreography; the [owner casebook](../research/owner-animation-casebook.md) gives examples. Rapid stylized actions may be shorter than ordinary-motion timing estimates. Inspect event density rather than enforce a fixed seconds-per-action rule. Treat a continuous scene as distinct from one unbroken shot.

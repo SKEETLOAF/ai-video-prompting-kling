@@ -45,3 +45,5 @@ Say how many, what they are doing, and how much they notice: "a dozen commuters,
 
 ## Audit before delivery
 Walk the sequence once per object and once per person. Who has the compass in each shot? Which sleeve is torn? Which way is each person going? Did the rain stop by itself? These checks take a minute and catch what reading shot by shot does not.
+
+For long choreography, add range-based invariants (e.g. one weapon, a specific costume asymmetry, fixed position until a payoff) and named effect states to the private continuity card. Check the source and destination of every important state transition. Repeat vulnerable state locally after cuts without restating the whole scene. Distinguish world positions from shot-local screen sides and authorized deformation from drift. See the [rooftop example audit](../research/owner-animation-casebook.md).

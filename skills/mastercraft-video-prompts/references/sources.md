@@ -73,3 +73,6 @@ Public HTML sources consulted; academic chapter summaries/abstracts only where f
 - Peter Markham, Screen Language (abstract): https://academic.oup.com/book/55131/chapter-abstract/425272916
 - StudioBinder blocking/staging article: https://www.studiobinder.com/blog/blocking-and-staging-scenes/
 The prompt translations, examples and test design are original Mastercraft proposals. Source-backed physical/artistic principles are not proof of video model compliance.
+
+## v0.6.2 owner-supplied case studies
+U2–U6: classroom fight, ocean adventure, samurai snack reversal, goose versus lizard, Ryuga versus Zero (HappyWan). Original prompts supplied in chat, reported good outputs; footage, reference assets and run settings not supplied for these cases. See [casebook](../research/owner-animation-casebook.md) for text-grounded observations, ambiguities and proposed transfers. No new external research or generation tests in this patch.

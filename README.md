@@ -33,3 +33,6 @@ Earlier versions: v0.5.x added practical routing, a smaller core, paste-ready ex
 
 ## v0.6.1 — visual direction knowledge patch
 Advanced optics and camera choreography, lighting and grading, visual storytelling and production design. Specialist references, six practical example groups and ten proposed visual evaluations. See [update readiness](skills/mastercraft-video-prompts/research/visual-direction-update.md). The owner’s 20,000-character maximum is explicitly retained in the core/compiler; stricter model and host limits apply. Model adapters and validation code are unchanged in this patch. No new footage tests.
+
+## v0.6.2 — expressive animation case-study patch
+Five owner-reported prompt cases, expressive animation guidance, stateful choreography and flexible camera/cadence rules. See [casebook](skills/mastercraft-video-prompts/research/owner-animation-casebook.md) and [operational reference](skills/mastercraft-video-prompts/references/expressive-animation.md). No new footage benchmarks. The 20,000-character ceiling remains unchanged.

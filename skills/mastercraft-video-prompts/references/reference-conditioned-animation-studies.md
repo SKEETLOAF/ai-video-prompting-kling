@@ -36,3 +36,6 @@ Every asset has a real supported binding; no invented appearance from missing re
 
 ## Follow-up footage evidence (2026-12-15)
 The owner subsequently supplied the actual Last Train MP4. See [inspected footage review](last-train-footage-review.md) for measured metadata, observed state/shot timing, successes, and repair hypotheses. This is direct visual evidence from one generation, not a controlled reference or JSON-format benchmark. Owner also reports a 22,000-character input limit in their host; confirm limits for the specific mode when necessary.
+
+## Additional owner-reported successful prompts (2026-12-15)
+See [five-case animation study](../research/owner-animation-casebook.md) for the classroom, ocean, samurai, goose and HappyWan rooftop examples; [expressive animation](expressive-animation.md) converts the lessons into a concise operational guide. The new examples are prompt text plus reported good content, not inspected footage. The earlier host-limit observation above does not override the owner's 20,000-character skill ceiling.

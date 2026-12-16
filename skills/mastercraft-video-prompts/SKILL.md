@@ -2,7 +2,7 @@
 name: mastercraft-video-prompts
 description: Direct AI video like a filmmaker and write prompts that come out right the first time, for any video generator (HappyWan, Wan, Kling, Seedance, Veo/Gemini Omni, Runway, MiniMax/Hailuo, Luma, LTX, and hosts such as Higgsfield). Covers text-to-video, image-to-video, reference images and Elements, first/last frames, multi-shot scenes, dialogue and lip sync, action and VFX, anime and stylised looks, continuity across clips, prompt length limits, and fixing failed generations. Use whenever someone wants a video prompt written, improved, shortened, translated between models, or repaired, plans a shot list or AI short, attaches character or set references for a video, or asks why a generation went wrong, even if they don't say "prompt".
 metadata:
-  version: "0.6.1"
+  version: "0.6.2"
   evidence-status: "Craft and vendor documentation; structural checks tested; footage benchmarks not yet run"
 ---
 # Mastercraft
@@ -39,7 +39,7 @@ Sort the brief into MUST, SHOULD and FLEX. Then give each fact one carrier: a re
 - **Names.** Use names, not pronouns, whenever two people are present. "Ren catches the door with his left hand."
 - **Visible behaviour.** Write what can be filmed, not what is felt. "She sets the cup down very gently" rather than "she is angry".
 - **Motion.** Include preparation, contact and settling. Floaty footage is missing the two ends of a movement.
-- **Camera.** One main move, with start and end framing. A locked camera is a choice, and often the best one.
+- **Camera.** One coherent path, with start and end framing; compound moves are valid when motivated. A locked camera is a choice, and often the best one.
 - **Light.** A source, its direction, and what stays dark.
 - **Sound.** Specific sounds, said separately from picture. Name the music, or say there is none.
 - **Ending.** End on a held state, so the clip has somewhere to stop.
@@ -60,7 +60,7 @@ When the user has images, clips or voices, or a character or place must recur, r
 ## 5. Check before delivering
 - **Length:** count it, and use the smallest of the owner's 20,000-character ceiling, the model's and the site's limits. `node scripts/check-prompt.cjs prompt.txt --model <id> --images N --seconds S` also checks handles, timings and speech length. If you can't run it, stay well under the limit and say the count is estimated. The limit is a ceiling, not a target. Some vendors silently drop text past the limit, so the ending vanishes. With no known limit, keep to the portable form's length in the index.
 - **Load:** does the action fit the seconds? A full physical action takes 2–4 s; speech runs about 2–3 words per second.
-- **Literal reading:** read it as a literal-minded model would. Look for pronouns that could mean two people, metaphors that would be drawn ("her anger explodes"), contradictions with a reference or an earlier shot, two camera moves, handles that are undeclared or unused, and seconds that don't add up.
+- **Literal reading:** read it as a literal-minded model would. Look for pronouns that could mean two people, metaphors that would be drawn ("her anger explodes"), contradictions with a reference or an earlier shot, conflicting camera moves, handles that are undeclared or unused, and seconds that don't add up.
 - **Integrity:** exact dialogue unchanged, every MUST present, no placeholders left.
 
 ## 6. Deliver
@@ -81,6 +81,7 @@ Look at the result, find which layer failed (mode, input, binding, length, load,
 | Lighting, atmosphere, colour grade and film finish | [lighting-grade.md](references/lighting-grade.md) |
 | Visual subtext, motifs, production design | [visual-storytelling.md](references/visual-storytelling.md) |
 | Weight, timing, anime motion, VFX, transformations | [animation.md](references/animation.md) |
+| Expressive style, character-specific choreography, deliberate deformation | [expressive-animation.md](references/expressive-animation.md) |
 | Story shape, cuts, rhythm, splitting into clips | [editing.md](references/editing.md) |
 | Recurring cast and sets, joining clips | [continuity.md](references/continuity.md) |
 | Acting, dialogue, voices, lip sync | [dialogue-performance.md](references/dialogue-performance.md) |
